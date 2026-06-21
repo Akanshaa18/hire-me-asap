@@ -1,0 +1,1956 @@
+"id","site","job_url","job_url_direct","title","company","location","date_posted","job_type","salary_source","interval","min_amount","max_amount","currency","is_remote","job_level","job_function","listing_type","emails","description","company_industry","company_url","company_logo","company_url_direct","company_addresses","company_num_employees","company_revenue","company_description","skills","experience_range","company_rating","company_reviews_count","vacancy_count","work_from_home_type"
+"in-d922226ef6149e93","indeed","https://www.indeed.com/viewjob?jk=d922226ef6149e93","https://davidjoseph-co.careers-page.com/jobs/edd4cba8-c682-4a47-9e41-cd7ac496a042?utm_medium=free_job_board&utm_source=indeed","Software Engineer","","San Francisco, CA, US","2026-06-19","fulltime","direct_data","yearly",180000.0,280000.0,"USD",False,"","","","","**About the Company**
+---------------------
+
+
+We're an early\\-stage, venture\\-backed applied research lab building the foundational infrastructure to train specialized AI agents. We turn real\\-world data streams into high\\-fidelity simulated environments that generate the training signal needed to make capable models — supporting frontier AI labs, hyperscalers, and enterprises building AI systems for complex, high\\-stakes work. Compute and algorithms are commoditizing fast; reinforcement\\-learning data remains the bottleneck, and we're built to scale training environments automatically from proprietary real\\-world data.
+
+**Founded 2025 · Small, fully technical team (\\~10\\) · Currently raising Series A · San Francisco.**
+
+**Why Join**
+------------
+
+* **Build the training loop, not a wrapper.** Our engineers work at the core of the RL pipeline — building the systems that generate training signal for frontier AI agents, not dashboards on top of someone else's model.
+* **Real customers, real usage.** We already ship software that leading AI teams depend on daily.
+* **Massive scope and ownership.** On a \\~10\\-person team you'll touch backend systems, data pipelines, automation infrastructure, internal tools, and customer\\-facing prototypes — with the autonomy to drive projects end to end.
+* **Founder\\-led technical culture.** Work directly alongside researchers and infrastructure engineers in a tight feedback loop, with no layers between you and the problem.
+
+**The Role**
+------------
+
+
+We're looking for a backend\\-leaning software engineer with experience on AI\\-related projects who can scale and automate our post\\-training pipeline. You'll thrive in a fast\\-moving, research\\-adjacent environment and bring a track record of optimizing systems for scale, driving down cost, and iterating quickly on Python\\-based stacks. This is a hands\\-on, individual\\-contributor role.
+
+### **What You'll Do**
+
+* Build and optimize automation pipelines that streamline the post\\-training stack for scale and cost efficiency
+* Maintain and support high\\-concurrency infrastructure powering customer training pipelines
+* Work with researchers and founders to turn experimental workflows into robust, production\\-ready systems
+* Develop backend services and APIs for environment generation, trace ingestion, and telemetry
+* Collaborate on parallelization and coordination of multiple agents across distributed systems
+* Ship pragmatic, high\\-quality software in a flat, deeply technical team
+
+**Tech stack:** Python, Rust, FastAPI, TypeScript, Agent SDKs, Redis, distributed systems, CPU\\-based infrastructure
+
+**Qualifications**
+------------------
+
+**Required**
+
+* 0–8 years of experience in software engineering, backend, or AI\\-adjacent work
+* Currently working on AI/agent\\-related projects
+* Strong Python proficiency for rapid iteration
+* Experience scaling systems at startups or big tech
+* Built backend systems, data pipelines, or automation infrastructure
+* Comfortable navigating and iterating quickly in large Python codebases
+* Experience with high\\-concurrency backend infrastructure (FastAPI, queuing, Redis)
+
+**Preferred**
+
+* Computer Science degree
+* Experience with agent SDKs, LLM tooling, or RL pipelines
+
+**Details**
+-----------
+
+* **Compensation:** $180,000–$280,000 \\+ competitive equity
+* **Location:** San Francisco, CA — on\\-site (relocation support available for the right candidate)
+* **Employment type:** Full\\-time
+* **Visa sponsorship:** Not available
+
+**Interview Process**
+---------------------
+
+* **Intro Chat (30 min)** with a founding team member — background, motivations, fit, and logistics.
+* **Technical Interview (30–60 min)** — a collaborative, experimental\\-design problem\\-solving session (not a traditional coding test).
+* **On\\-site Work Trial (1–3 days)** — working alongside the team on real or representative tasks.
+* **Offer.**","","","","","","","","","","","","","",""
+"in-acc14642c2998183","indeed","https://www.indeed.com/viewjob?jk=acc14642c2998183","https://www.tesla.com/careers/search/job/274112?source=Indeed","Integration Engineer, Keys & Authentication","Tesla","Palo Alto, CA, US","2026-06-19","fulltime","direct_data","yearly",140000.0,300000.0,"USD",False,"","","","","**What to Expect**
+This Integration Engineer will be responsible for maintaining our leading position in the industry by providing the most seamless vehicle access control experience to our customers. This role will involve evaluating future technologies as well as ensuring current production systems work flawlessly, by collaborating with various cross\\-functional teams, including design (software, electrical and mechanical), validation, manufacturing, service, and program management. Integration Engineers are responsible for the overall functionality and performance of keys and security systems throughout the product life cycle. This role will work with various wireless technologies (BLE, UWB, NFC) in combination with iOS, Android, and other custom devices, as well as optimize systems in the context of many vehicle platforms and connected backend services.  
+
+**What You'll Do*** Design prototypes to evaluate new technologies
+* Bring\\-up and debug early software and hardware prototypes through characterizing the systems and ensuring systems perform to requirements
+* Turn user behaviors and experience for the access control systems into actionable software and hardware requirements
+* Lead software architecture design of access control products and features
+* Define system software and hardware interfaces
+* Serve as a system leader to provide technical direction for electrical, software, manufacturing, mechanical design, and service teams
+* Support validation teams in developing component and system level test plans to meet product requirements
+* Understand and debug hardware and software interactions during design, launch, and deployment of products or features
+* Perform field data analysis to improve design and performance of the system
+* Analyze changes to assess impact to systems by summarizing impacted devices, interfaces and process in the hardware and software domain
+  
+
+**What You'll Bring*** Degree in Electrical Engineering, Computer Engineering, Systems Engineering, or equivalent experience
+* Comfortable with Electrical Engineering fundamentals
+* Experience with low power wireless networks, preferably Bluetooth Low Energy or Ultra Wide Band
+* Proficient in Python
+* Strong C/C\\+\\+ comprehension
+* Excellent at hands\\-on debugging complex systems involving network microprocessors
+* Experience prototyping embedded systems involving handling hardware and wiring
+* Comfortable analyzing data to improve design and performance of a system
+* Understanding of hardware and software development processes
+* Experience with automotive communication protocols (CAN and LIN), preferred
+  
+
+**Compensation and Benefits**
+Benefits
+Along with competitive pay, as a full\\-time Tesla employee, you are eligible for the following benefits at day 1 of hire:
+
+
+* Medical plans \\> plan options with $0 payroll deduction
+* Family\\-building, fertility, adoption and surrogacy benefits
+* Dental (including orthodontic coverage) and vision plans, both have options with a $0 paycheck contribution
+* Company Paid (Health Savings Accounts) HSA Contribution when enrolled in the High\\-Deductible medical plan with HSA
+* Healthcare and Dependent Care Flexible Spending Accounts (FSA)
+* 401(k) with employer match, Employee Stock Purchase Plans, and other financial benefits
+* Company paid Basic Life, AD\\&D
+* Short\\-term and long\\-term disability insurance (90 day waiting period)
+* Employee Assistance Program
+* Sick and Vacation time (Flex time for salary positions, Accrued hours for Hourly positions), and Paid Holidays
+* Back\\-up childcare and parenting support resources
+* Voluntary benefits to include: critical illness, hospital indemnity, accident insurance, theft \\& legal services, and pet insurance
+* Weight Loss and Tobacco Cessation Programs
+* Tesla Babies program
+* Commuter benefits
+* Employee discounts and perks program
+Expected Compensation
+$140,000 \\- $300,000/annual salary \\+ cash and stock awards \\+ benefits
+Pay offered may vary depending on multiple individualized factors, including market location, job\\-related knowledge, skills, and experience. The total compensation package for this position may also include other elements dependent on the position offered. Details of participation in these benefit plans will be provided if an employee receives an offer of employment.
+
+  
+
+Tesla is an Equal Opportunity / Affirmative Action employer committed to diversity in the workplace. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, age, national origin, disability, protected veteran status, gender identity or any other factor protected by applicable federal, state or local laws.  
+
+  
+
+Tesla is also committed to working with and providing reasonable accommodations to individuals with disabilities. Please let your recruiter know if you need an accommodation at any point during the interview process.","Industrial Manufacturing","https://www.indeed.com/cmp/Tesla","https://d2q79iu7y748jz.cloudfront.net/s/_squarelogo/256x256/5e42be6c7dd264b60310b59afb8a3c48","https://www.tesla.com","1 Tesla Road Austin, TX 78725","10,000+","$5B to $10B (USD)","Tesla is accelerating the world’s transition to sustainable energy.","","","","","",""
+"in-0ea2665bd64abda4","indeed","https://www.indeed.com/viewjob?jk=0ea2665bd64abda4","https://hcwp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2012915","Principal Software Engineer","Coherent Corp.","Santa Clara, CA, US","2026-06-19","fulltime","direct_data","yearly",114375.0,195875.0,"USD",False,"","","","talentacquisition@coherent.com","**Primary Duties \\& Responsibilities**
+* Work with internal customers to define the automated process and system specifications.
+* Understand and document customers’ requirements and reach agreements with customers.
+* Work with hardware engineering colleagues to design/select suitable key parts as part of system conception design.
+* Create software architecture as part of system conception design.
+* Assess software\\-related risks with necessary mitigations.
+* Develop software and coding based on software architecture.
+* Test new developed modules if feasible.
+* Simulate environment to verify key algorithms.
+* Finish the whole software coding within the pre\\-defined schedule.
+* Set up PC and install necessary software and hardware drivers.
+* Make each control module functional individually.
+* Debug software to make each functional unit work properly.
+* Integrate system to make the whole auto sequence as defined.
+* Work with hardware engineering colleagues to continuously trial run the system and improve and verify the system reliability.
+* Install the system on the production floor and work with the customer to qualify the system.
+* Support the production and trouble\\-shooting system issues if needed.
+
+  
+
+
+**Education \\& Experience**
+
+
+* 15\\+ yrs. of software engineering experience in automated process and test systems development is must.
+* Skilled in the use of software development language such as C\\#, C, C\\+\\+.
+* Knowledge of optical communication technology is preferred.
+
+
+**Skills \\& Other Requirements**
+
+
+* Expert in the design and developing software for automated assembly and test systems for optical data communication related product manufacturing, such as transceivers, OCS, and CPO.
+* Proficient in motion control and machine vision technology applications.
+* Familiar with deep learning technology application is a plus.
+* Ability to develop regular automation projects independently.
+* Ability to work closely with colleagues from various fields.
+* Excels in a high teamwork sprit across teams, departments, and sites.
+* Able to support a flexible work schedule due to the needs of collaboration with multiple facility’s customers and colleagues.
+
+  
+
+
+**Working Conditions**
+
+
+* 8\\-hour shift: 8 AM to 5 PM. May need to work on some irregular hours, such as earnings and weekends, for urgent production support.
+* Must be able to function in a fast\\-paced environment, carrying out multiple projects at a time.
+* Candidate may need to occasionally travel overseas to customer site for system transfer or support.
+
+  
+
+
+**Physical Requirements**
+
+
+* Able to work in a clean room environment when needed.
+
+
+**Safety Requirements**
+
+  
+
+
+
+All employees are required to follow the site EHS procedures and Coherent Corp. Corporate EHS standards.
+
+
+**Quality and Environmental Responsibilities**
+
+  
+
+
+
+Depending on location, this position may be responsible for the execution and maintenance of the ISO 9000, 9001, 14001 and/or other applicable standards that may apply to the relevant roles and responsibilities within the Quality Management System and Environmental Management System.
+
+
+**Culture Commitment**
+
+
+
+Ensure adherence to company’s values (ICARE) in all aspects of your position at Coherent Corp.:
+
+
+**I**ntegrity – Create an Environment of Trust
+
+
+**C**ollaboration – Innovate Through the Sharing of Ideas
+
+
+**A**ccountability – Own the Process and the Outcome
+
+
+**R**espect – Recognize the Value in Everyone
+
+
+**E**nthusiasm – Find a Sense of Purpose in Work
+
+  
+
+
+
+*Coherent Corp. is an equal opportunity/affirmative action employer. All qualified applicants will receive consideration for employment without regard to sex, gender identity, sexual orientation, race, color, religion, national origin, disability, protected Veteran status, age, or any other characteristic protected by law.*
+
+  
+
+
+
+*If you need assistance or an accommodation due to a disability, you may contact us at* *talentacquisition@coherent.com**.*  
+
+
+
+ABOUT US
+
+
+Coherent is a global leader in lasers, engineered materials and networking components. We are a vertically integrated manufacturing company that develops innovative products for diversified applications in the industrial, optical communications, military, life sciences, semiconductor equipment, and consumer markets. Coherent provides a comprehensive career development platform within an environment that challenges employees to perform at their best, while rewarding excellence and hard\\-work through a competitive compensation program. It's an exciting opportunity to work for a company that offers stability, longevity and growth. Come Join Us!
+  
+
+  
+
+**Note to recruiters and employment agencies:** We will not pay for unsolicited resumes from recruiters and employment agencies unless we have a signed agreement and have required assistance, in writing, for a specific opening.  
+
+
+JOB INFO
+
+
+Job Identification
+2012915
+Posting Date
+06/19/2026, 07:05 PM
+Degree Level
+Bachelor's Degree
+Job Schedule
+Full time
+Locations
+ 5100 Patrick Henry Drive, Santa Clara, CA, 95054, US
+(On\\-site)
+Pay Scale
+$114,375 \\- $195,875 per year
+LinkedIn
+\\#LI\\-JF1","","https://www.indeed.com/cmp/Coherent-Corp.-1","https://d2q79iu7y748jz.cloudfront.net/s/_squarelogo/256x256/040515f58e96bdc05032070da49ab4ca","https://www.coherent.com/","Saxonburg, PA","10,000+","$1B to $5B (USD)","Coherent Corp. empowers market innovators to define the future through breakthrough technologies, from materials to systems.","","","","","",""
+"in-c225f87186d32b0a","indeed","https://www.indeed.com/viewjob?jk=c225f87186d32b0a","https://www.github.careers/jobs/5496/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f","Staff Design Engineer","GitHub","San Francisco, CA, US","2026-06-18","","direct_data","yearly",200500.0,372300.0,"USD",True,"","","","","About GitHub: GitHub is the world’s leading platform for agentic software development — powered by Copilot to build, scale, and deliver secure software. Over 180 million developers, including more than 90% of the Fortune 100 companies, use GitHub to collaborate, and more than 77,000 organisations have adopted GitHub Copilot.  
+
+Locations: In this role you can work from San Francisco, California United States  
+
+Overview:
+
+As a Staff Design Engineer at GitHub, you’ll play a key role in shaping the future of GitHub’s product experience and in defining what design engineering leadership looks like across the company. You won’t just prototype ideas: you’ll help drive them into production systems that ship, scale, and delight users. You’ll work at the intersection of design, engineering, and product strategy, and you’ll be accountable for outcomes — from early concepts through shipping production\\-ready features.  
+
+In this role, you’ll lead by example as an individual contributor, mentor design engineers, influence cross\\-team technical and design decisions, and partner closely with product, platform, and design leadership on long\\-term strategy. You'll work hands\\-on with design primitives, open source systems, and emerging front\\-end technologies. You'll prototype, build, iterate, and refine experiences that millions of developers rely on. You'll bring curiosity, strong opinions on quality, and the range to take work from concept through ship.  
+
+Design Engineers at GitHub are expert individual contributors with a lot of autonomy and trust. We're looking for someone who builds as a way of thinking — someone who sketches ideas in code, navigates ambiguity with confidence, and drives clarity across teams. This role is ideal for builders excited to elevate how design engineering shapes GitHub and help define the future of developer experience at scale.
+Responsibilities:
+* Front\\-End Craft \\& Adaptability: Deliver front\\-end experiences with a focus on quality and detail, adapting quickly to new technologies and approaches—even when all the answers aren’t clear.
+* Exploration \\& Prototyping: Rapidly explore and prototype interactive concepts, especially around emerging UX patterns and AI\\-ready design languages, moving fast to test ideas and learn what works.
+* Experiment with design primitives and open source systems.
+* Systems \\& Architecture: Support evolving and scaling design systems, contribute to robust information architecture, and help advance open source initiatives.
+* Design Systems Integration: Integrate and use design system components to deliver product consistency and alignment with company standards.
+* Communication: Collaborate and communicate clearly with cross\\-disciplinary teams throughout ideation, design, and development for inclusive and well\\-understood messaging.
+* Accessibility \\& Craft: Deliver accessible, high\\-quality visual and interaction designs from concept to completion, ensuring assets, flows, and animations support GitHub’s brand and principles.
+* Shaping: Defining great products and developer experiences with a point of view, where good defaults and what not to include is as intentional as essential as what makes it into the final solution.
+* Brand \\& Experience: Build and refine interactive experiences that fully reflect GitHub’s brand vision.
+* Progress and tempo: it's easy to get caught up in the meta\\-design details, so our team must be mindful that we keep making decisions and move forward quickly. We prioritize progress over correctness.
+* Curiosity: In a fast\\-paced environment like AI and LLMs, our designers remain curious and comfortable learning about existing and upcoming new capabilities to identify opportunities.
+* Design Quality: Bridge the gap and collaborate with product, design, and engineering to build high\\-quality, scalable, and interactive components.
+
+
+Qualifications:
+**Required Qualifications:*** 10\\+ years experience in front\\-end engineering or development
+	+ OR Bachelor's Degree in Industrial Design, Industrial Design, Graphic Design, Art, Computer Science, Human Factors Engineering, Human Computer Interaction, Information Architecture, or related field AND 8\\+ years experience in front\\-end engineering or development
+	+ OR Master's Degree in Industrial Design, Industrial Design, Graphic Design, Art, Computer Science, Human Factors Engineering, Human Computer Interaction, Information Architecture, or related field AND 6\\+ years experience in front\\-end engineering or development
+	+ OR Doctorate in Industrial Design, Industrial Design, Graphic Design, Art, Computer Science, Human Factors Engineering, Human Computer Interaction, Information Architecture, or related field AND 4\\+ years experience in front\\-end engineering or development
+	+ OR equivalent experience.
+* Fluency with modern front\\-end technologies and design/prototyping tools like Figma; experience working directly in codebases and working with AI\\-powered design and development tools and workflows.
+* Hands\\-on engineering experience with modern front\\-end technologies (e.g., React, CSS, HTML, JavaScript/TypeScript) and design systems.
+
+ **Preferred Qualifications:*** Comfort with a hybrid working model, including regular presence in the GitHub San Francisco office to support team collaboration and connection.
+* Experience building AI and agentic experiences.
+* Experience working with Engineers, Product Managers, and other Designers applying UX principles, and a user\\-centric approach.
+* Experience with WCAG compliance and/or implementing accessibility best practices.
+* Experience building products for developer tools.
+
+
+Compensation Range: The base salary range for this job is USD $200,500\\.00 \\- USD $372,300\\.00 /Yr.  
+
+  
+
+These pay ranges are intended to cover roles based across the United States. An individual's base pay depends on various factors including geographical location and review of experience, knowledge, skills, abilities of the applicant. At GitHub certain roles are eligible for benefits and additional rewards, including annual bonus and stock. These rewards are allocated based on individual impact in role. In addition, certain roles also have the opportunity to earn sales incentives based on revenue or utilization, depending on the terms of the plan and the employee's role.  
+
+  
+
+This position will be open for a minimum of 3 days, with applications accepted on an ongoing basis until the position is filled.  
+
+GitHub Leadership Principles:
+**GitHub values**
+
+
+* Customer\\-obsessed
+* Ship to learn
+* Growth mindset
+* Own the outcome
+* Better together
+* Diverse and inclusive
+
+
+**Manager fundamentals**
+
+
+* Model
+* Coach
+* Care
+
+
+**Leadership principles**
+
+
+* Create clarity
+* Generate energy
+* Deliver success
+
+
+Who We Are: GitHub is the world’s leading AI\\-powered developer platform with 150 million developers and counting. We’re also home to the biggest open\\-source community on earth (and 99% of the world’s software has open\\-source code in its DNA). Many of the apps and programs you use every day are built on GitHub.  
+
+Our teams are dreamers, doers, and pioneers, leading the way in AI, driving humanitarian efforts around the globe, and even sending open source to Mars (and beyond!). At GitHub, our goal is to create the space you need to do your best work. We’re remote\\-first and offer competitive pay, generous learning and growth opportunities, and excellent benefits to support you, wherever you are—because we know that people flourish when they can work on their own terms.  
+
+Join us, and let’s change the world, together.  
+
+EEO Statement: GitHub is made up of people from a wide variety of backgrounds and lifestyles. We embrace diversity and invite applications from people of all walks of life. We don't discriminate against employees or applicants based on gender identity or expression, sexual orientation, race, religion, age, national origin, citizenship, disability, pregnancy status, veteran status, or any other differences. Also, if you have a disability, please let us know if there's any way we can make the interview process better for you; we're happy to accommodate!","","https://www.indeed.com/cmp/Github","https://d2q79iu7y748jz.cloudfront.net/s/_squarelogo/256x256/dab6afa7f42ebfc7bf2388f07b723c58","https://github.com","San Francisco, California, United States","","","","","","","","",""
+"in-155c4d9bff25fa31","indeed","https://www.indeed.com/viewjob?jk=155c4d9bff25fa31","https://intonenetworks.com/careers-at-intone","SOFTWARE ENGINEER","Intone Networks","Sunnyvale, CA, US","2026-06-18","","","","","","",False,"","","","","Basic Qualifications for Engineer Software 2 · Experience developing test software using LabVIEW programming language. · NI LabVIEW Certified LabVIEW Developer (CLD) certification · Familiar with PLC ladder logic programming and communication protocols, EtherNet\\\\IP and Modbus. · 5\\+ years’ experience developing test software using LabVIEW programming language. · NI LabVIEW Certified LabVIEW Architect (CLA) certification · Experience with Allen Bradley PLC ladder logic programming and communication protocols, EtherNet/IP and Modbus.","","https://www.indeed.com/cmp/Intone-Networks","https://d2q79iu7y748jz.cloudfront.net/s/_squarelogo/256x256/e49b869b922dbb240e92500077beef77","https://www.intonenetworks.com","10 Austin Ave, Iselin, New Jersey – 08830","201 to 500","$5M to $25M (USD)","","","","","","",""
+"in-2061ebc31c73ee62","indeed","https://www.indeed.com/viewjob?jk=2061ebc31c73ee62","https://jobs.ashbyhq.com/lilt-corporate/55971c15-9633-482e-92f2-b80dffa4f256?utm_source=D3jlJokvKX","Android Application Engineer","Lilt- Lega Italiana per la Lotta contro i Tumori","San Francisco, CA, US","2026-06-18","fulltime","","","","","",False,"","","","recruiting@lilt.com","**About LILT**
+==============
+
+**AI is changing how the world communicates — and LILT is leading that transformation.**
+
+
+We're on a mission to **make the world's information accessible to everyone**, regardless of the language they speak. We use cutting\\-edge **AI, machine translation, and human\\-in\\-the\\-loop** expertise to translate content faster, more accurately, and more cost\\-effectively without compromising on brand, voice, or quality.
+
+
+At LILT, we empower our teammates with leading tools, global collaboration, and growth opportunities to do their best work. Our company virtues—**Work together, win together; Find a way or make one; Quicker than they expect; Quality is Job 1**—guide everything we do. We are trusted by Intel Corporation, Canva, the United States Department of Defense, the United States Air Force, ASICS, and hundreds of global Enterprises. Backed by Sequoia, Intel Capital, and Redpoint, we’re building a category\\-defining company in a $50B\\+ global translation market being redefined by AI.
+
+
+LILT is looking for an Android Application Engineer to join the team building LILT Converse, our on\\-device instant translation application. Converse enables secure, real\\-time speech translation without an internet connection — making it the go\\-to solution for government, defense, and enterprise teams operating in communication\\-sensitive or connectivity\\-constrained environments. You will work at the intersection of cutting\\-edge on\\-device AI and polished mobile UX, building software that runs large multilingual speech models directly on Android hardware leveraging Qualcomm Snapdragon AI acceleration. This is a high\\-impact role on a product that is moving quickly.
+
+
+As the Android engineer on Converse, you will own the Android application end\\-to\\-end — from architecture and on\\-device ML integration through performance tuning, release, and reliability in the field — working closely with ML, product, and design on a small senior team. You will architect new features, integrate on\\-device ML models, optimize performance, manage large local model assets, and ensure rock\\-solid reliability in the field. You will ship capabilities like multilateral translation (simultaneous 3\\+ language conversations), utterance management, kiosk deployment modes, and enterprise configuration. You will be comfortable reasoning about hardware constraints, APK packaging, sideloading workflows, and the tradeoffs of running multi\\-gigabyte inference workloads on mobile SoCs.
+
+
+We are looking for someone who thrives in a fast\\-moving startup environment and takes pride in shipping software that works in the real world under demanding conditions.
+
+
+This position may require access to U.S. government systems, facilities, or controlled information. Candidates must be U.S. citizens or nationals, or otherwise eligible to obtain any required government access authorization. LILT will consider all applicants and will work with selected candidates to determine applicable requirements.
+
+**WHAT WE'RE LOOKING FOR**
+==========================
+
+**Required**
+------------
+
+* 4\\+ years of professional Android development (Kotlin), with a track record of owning a production Android app end\\-to\\-end — architecture, implementation, release, and field reliability
+* Strong Android fundamentals: Android SDK, Jetpack, lifecycle, background work, and storage APIs
+* Experience integrating native libraries via NDK/JNI (ML runtimes, audio engines, or similar)
+* Comfort optimizing performance on physical devices — memory, latency, thermal behavior under sustained workloads
+* Experience with offline\\-first applications and large on\\-device assets (multi\\-GB model files, packaging, sideloading)
+* Real\\-time audio on Android: microphone capture, TTS/speaker output, and low\\-latency audio pipelines (including USB microphone support)
+* On\\-device speech pipeline integration: wiring ASR translation TTS, handling streaming partial results, and managing turn\\-taking in a live conversation UI
+* Enterprise deployment familiarity: sideloading, MDM/kiosk modes, pre\\-provisioned device configuration
+* Bias toward shipping reliable software in demanding, real\\-world conditions
+
+**Strong plus**
+---------------
+
+* On\\-device ML runtime integration (ONNX Runtime, TensorFlow Lite, or Qualcomm QNN / Snapdragon NPU acceleration)
+* External display / kiosk UX (HDMI output, presentation layers, broadcast\\-style overlays)
+* Secure data handling: encrypted export, USB storage workflows, air\\-gapped or connectivity\\-constrained environments
+* Prior work with government, defense, or enterprise customers
+
+**Bonus**
+---------
+
+* Deep speech/audio domain expertise beyond app integration — e.g. tuning latency/quality tradeoffs, noise handling and audio preprocessing, model quantization on mobile SoCs, or direct work with speech model runtimes
+* iOS / Swift experience
+* CI/CD with hardware\\-in\\-the\\-loop testing on physical devices
+
+**Our Story**
+=============
+
+
+Our founders, Spence and John met at Google working on Google Translate. As researchers at Stanford and Berkeley, they both worked on language technology to make information accessible to everyone. While together at Google, they were amazed to learn that Google Translate wasn’t used for enterprise products and services inside the company.The quality just wasn’t there. So they set out to build something better. LILT was born.
+
+
+LILT has been a machine learning company since its founding in 2015\\. At the time, machine translation didn’t meet the quality standard for enterprise translations, so LILT assembled a cutting\\-edge research team tasked with closing that gap. While meeting customer demand for translation services, LILT has prioritized investments in Large Language Models, human\\-in\\-the\\-loop systems, and now agentic AI.
+
+
+With AI innovation accelerating and enterprise demand growing, the next phase of LILT’s journey is just beginning.
+
+**Our Tech**
+============
+
+
+What sets our platform apart:
+
+* Brand\\-aware AI that learns your voice, tone, and terminology to ensure every translation is accurate and consistent
+* Agentic AI workflows that automate the entire translation process from content ingestion to quality review to publishing
+* 100\\+ native integrations with systems like Adobe Experience Manager, Webflow, Salesforce, GitHub, and Google Drive to simplify content translation
+* Human\\-in\\-the\\-loop reviews via our global network of professional linguists, for high\\-impact content that requires expert review
+
+**LILT in the News**
+====================
+
+* Featured in The Software Report’s Top 100 Software Companies!
+* LILT makes it onto the Inc. 5000 List.
+* LILT’s continues to be an intellectual powerhouse, holding numerous patents that help power the most efficient and sophisticated AI and language models in the industry.
+* Check out all our news on our website.
+
+*Information collected and processed as part of your application process, including any job applications you choose to submit, is subject to LILT's Privacy Policy at* *https://lilt.com/legal/privacy**.*
+
+*At LILT, we are committed to a fair, inclusive, and transparent hiring process. As part of our recruitment efforts, we may use artificial intelligence (AI) and automated tools to assist in the evaluation of applications, including résumé screening, assessment scoring, and interview analysis. These tools are designed to support human decision\\-making and help us identify qualified candidates efficiently and objectively. All final hiring decisions are made by people. If you have any concerns, require accommodations, or would like to opt\\-out of the use of AI in our hiring process, please let us know at recruiting@lilt.com.*
+
+*LILT is an equal opportunity employer. We extend equal opportunity to all individuals without regard to an individual’s race, religion, color, national origin, ancestry, sex, sexual orientation, gender identity, age, physical or mental disability, medical condition, genetic characteristics, veteran or marital status, pregnancy, or any other classification protected by applicable local, state or federal laws. We are committed to the principles of fair employment and the elimination of all discriminatory practices.*","","https://www.indeed.com/cmp/Lilt---Lega-Italiana-Per-La-Lotta-Contro-I-Tumori-1","https://d2q79iu7y748jz.cloudfront.net/s/_squarelogo/256x256/394ea438210dbd4091a187bee285beaa","","","","","","","","","","",""
+"in-63c387015b4a49ac","indeed","https://www.indeed.com/viewjob?jk=63c387015b4a49ac","https://jobs.ashbyhq.com/Commure/ee0220cc-ecec-413f-a22a-4d4d229683de?embed=js","Senior Software Engineer - AI Integrations","Commure","Mountain View, CA, US","2026-06-18","fulltime","direct_data","yearly",170000.0,240000.0,"USD",False,"","","","","At Commure, we're building the AI Operating System for healthcare, the foundation that defines how care is delivered, documented, and financed. Our platform spans the full care journey: Ambient AI and Dictation eliminating documentation burden at the point of care, intelligent Agents automating patient and revenue workflows, and autonomous RCM processing billions in claims, all on a single AI\\-native platform integrated with 60\\+ EHRs.
+
+
+Healthcare carries a $1 trillion administrative burden and we're at the center of transforming it. Today, 500,000\\+ clinicians across 500\\+ healthcare organizations nationwide trust Commure to handle $25B\\+ in annual claims and support over 200 million patient interactions. Our latest $70M raise at a $7B valuation reflects the confidence the market has placed in this mission.
+
+
+Our team works directly alongside clinicians, not through layers of process, which means the gap between what you build and its impact on patient care is immediate. We move fast, deploy daily, and take full ownership from early thinking to production. If you're energized by hard problems, high stakes, and a team that holds itself to a high bar, you'll find your people here.
+
+
+The future of healthcare is being built right now. Come deliver this transformation.
+
+
+**About the Role**
+
+
+At Commure, the AI Integration Team plays a crucial role in supporting the company’s core products, Revenue Cycle Management (RCM) and Ambient, by ensuring seamless data flow between our platform and over 40 Electronic Medical Records (EMRs). This team is responsible for fetching vital Encounter and Appointment data from multiple EMRs and, when necessary, writing data back to these systems. The team's work ensures the interoperability and smooth exchange of healthcare data via HL7, enabling healthcare providers to deliver more efficient and accurate care while streamlining administrative processes. We're looking for a Senior Software Engineer who takes ownership end\\-to\\-end, moves fast, and wants their work to directly impact how care is delivered.
+
+  
+
+*This role will be Hybrid, based out of our Mountain View office 3 days a week.*
+
+
+**What You'll Do**
+
+
+* Design and implement complex integration solutions between our platform and third\\-party healthcare systems (EHRs, insurance providers, etc.) while ensuring high performance, reliability, and scalability.
+* Utilize the latest developments in LLM technology to automate the reverse\\-engineering of electronic health records.
+* Collaborate with cross\\-functional teams (product, engineering, and healthcare) to gather integration requirements, define technical approaches, and prioritize tasks based on business needs.
+* Contribute to the technical direction of the integration platform by proposing and implementing improvements to architecture, tools, and technologies.
+* Take ownership of end\\-to\\-end integration workflows, from design and development through to deployment and post\\-launch monitoring.
+* Identify and resolve performance bottlenecks, troubleshoot integration issues, and proactively improve the reliability of integrations in production environments.
+* Ensure all integration work adheres to healthcare compliance and security standards (e.g., HIPAA, HL7, FHIR) and collaborate with security teams to protect sensitive data.
+* Work closely with junior engineers to provide technical guidance and mentorship, helping them solve problems and ensuring high\\-quality code standards are followed.
+* Drive the implementation of best practices for integration development, including testing, error handling, version control, and continuous integration.
+* Collaborate with DevOps and QA teams to implement monitoring and alerting systems that ensure integration reliability and system health in production.
+* Stay up\\-to\\-date with industry trends in healthcare technology, integration patterns, and emerging tools, continuously suggesting and applying innovations that can improve system performance and integration capabilities.
+* Participate in agile development cycles, contributing to sprint planning, retrospectives, and maintaining a collaborative and efficient working environment
+
+**What You Have**
+
+
+* \\[Required] Bachelor’s or Master’s degree in Computer Science, Engineering, or a related field, or equivalent extensive experience
+* Professional software development industry experience
+* Proficiency in frontend languages like Javascript, HTML, CSS
+* Proficiency in backend languages like Python, Go, or C\\+\\+.
+* Experience including but not limited to Git, GCP / AWS, Docker, Kubernetes, relational and non\\-relational DBs, and monitoring/alerting tools
+* Proven track record of designing and implementing end\\-to\\-end solutions and making successful architectural decisions
+* Excellent communication and collaboration skills, with the ability to work in a fast\\-paced, dynamic environment.
+
+Please be aware that all official communication from us will come exclusively from email addresses ending in **@****getathelas.com**, **@****commure.com** or **@****augmedix.com**.Any emails from other domains are not affiliated with our organization.
+
+  
+
+  
+
+Employees will act in accordance with the organization’s information security policies, to include but not limited to protecting assets from unauthorized access, disclosure, modification, destruction or interference nor execute particular security processes or activities. Employees will report to the information security office any confirmed or potential events or other risks to the organization. Employees will be required to attest to these requirements upon hire and on an annual basis.
+
+
+Compensation Range: $170K \\- $240K","","https://www.indeed.com/cmp/Commure","","","","","","","","","","","",""
+"in-5087f89d4ac4d88a","indeed","https://www.indeed.com/viewjob?jk=5087f89d4ac4d88a","https://jobs.lever.co/drivemode/017c4856-bc6c-4622-b272-cd66fbaf9a04","Staff IVI Simulation & Tooling Engineer","Drivemode","Mountain View, CA, US","2026-06-18","fulltime","direct_data","yearly",248000.0,292000.0,"USD",False,"","","","","**About Drivemode**
+
+
+
+Drivemode is a California\\-based division of Honda Motor Co., Ltd. We are a small, passionate
+
+
+
+team of software product innovators helping Honda Automotive be competitive in the Electric
+
+
+
+Vehicle market. We build application experiences for mobile devices. Are you passionate about
+
+
+
+creating next\\-generation delightful digital experiences for automotive? Maybe you have worked
+
+
+
+at some notable EV companies in this capacity? Would you like to work on new products and
+
+
+
+product categories at Honda and help Honda invent the future of automotive? Then we would
+
+
+
+like to hear from you!
+
+  
+
+
+**Why Drivemode:**
+
+
+
+Drivemode is the new software and user experience subsidiary of Honda that is focused on
+
+
+
+digital experience for new electric vehicles. You will be joining an exciting startup environment
+
+
+
+that combines impactful work and competitive compensation. By becoming a part of our team,
+
+
+
+you'll contribute to our crucial mission of changing the way people engage with vehicles and
+
+
+
+help solve the world's environmental challenges. This presents an exceptional opportunity to be
+
+
+
+at the forefront of innovation and drive Honda's success in the Auto market.
+
+  
+
+
+**About the Role:**
+
+
+
+We are looking for an experienced Staff Software Engineer generalist to join the Drivemode IVI
+
+
+
+Team as a foundational team member. Our goal is to assist Honda in delivering software
+
+
+
+modules and tools in support of Honda’s broader initiatives in IVI, whether current or future
+
+
+
+vehicles.
+
+  
+
+
+
+As part of this role, you help develop technical roadmaps, take a lead in implementing them,
+
+
+
+along with initial bring\\-up of developer tools, environments, and approaches to validation, in
+
+
+
+support of current Honda vehicles and future models. We are looking for someone who has a
+
+
+
+strong sense of ownership, has experience with state\\-of\\-the\\-art approaches in the IVI space, but
+
+
+
+is also enthusiastic about trying new technologies such as cloud\\-based virtualization of vehicle
+
+
+
+ECU topologies and Agentic AI, and does not hesitate to do whatever it takes to get things
+
+
+
+done, even if outside your usual responsibility area. This is a new team, so this is an opportunity
+
+
+
+to be a foundational member.
+
+  
+
+
+
+Current focus for the team is building “shift left” tooling around a cloud\\-based virtual simulator of
+
+
+
+the Digital Cockpit/Cabin, including Infotainment, Cluster, and other virtual ECU components
+
+
+
+pertaining to Digital Cabin. You will be a significant contributor to this initiative.
+
+
+
+As part of Honda, the candidate will need to interact closely with Honda counterparts in Japan.
+
+  
+
+
+### **What You Will Do:**
+
+* Help set up development environments and best practices.
+
+
+* Work with Leadership/Manager and Product Owners to agree upon initial activities and
+
+
+
+prioritized backlog.
+
+
+* Collaborate to determine prioritized implementation plans for backlog items.
+
+
+* Kick off the implementation of backlog items and see through to release.
+
+
+* Help develop faster go\\-to\\-market approaches, including accelerated testing in virtual
+
+
+
+environments.
+
+
+* Take the initiative to explore how Agentic AI can be incorporated into our virtual rigs.
+
+
+* Work with Honda vendors that are dependencies.
+
+
+* Take a technical lead in the next IVI iterations and next\\-generation platforms.
+
+
+* Occasional travel to Japan.
+
+### **What We Are Looking For:**
+
+* Minimum 10 years of experience in HMI vehicle software development.
+
+
+* Android Automotive Platform experience.
+
+
+* Android Automotive
+
+
+* Application layer experience.
+
+
+* Experience architecting, building, and deploying IVI environments.
+
+
+* Take a lead in evolving observability, logging and telematics best practices.
+
+
+* Fluent in at least: Kotlin, C\\+\\+
+
+
+* A flexible attitude and entrepreneurial mindset. Be willing to engage outside of your
+
+
+
+usual responsibility area, learn new technologies and tackle challenges beyond IVI.
+
+
+### **Nice to Have**
+
+
+* Digital Twin and Software\\-Defined Vehicle Appreciation.
+
+
+* Cuttlefish.
+
+
+* Agentic AI experience.
+
+
+* CarPlay / Android Auto
+
+
+* Hardware Abstraction Layers
+
+
+* Mobile application development experience.
+
+
+* Rust, Golang.
+
+
+* Experience working with Japanese vendors and OEMs.
+
+
+* Rudimentary Japanese (not required).
+
+
+
+$248,000 \\- $292,000 a year
+This is the position's total compensation package including the company's bonus structure. This position also comes with full benefits. Actual compensation packages are based on a wide array of factors unique to each candidate, including but not limited to demonstrated skill set, years and depth of relevant experience, and some role\\-dependent factors. We welcome direct conversations with each candidate about compensation in all of our initial calls.
+**EEOC Statement**
+Drivemode is proud of a very diverse team with employees coming from 5 continents/11 countries as of today. Diversity in our workplace has played an important part in our success; we recognize each employee’s unique background, knowledge, experiences, ideas, and viewpoints, which are all critical in developing a product that has the greatest impacts on drivers all over the world.
+
+Drivemode provides equal opportunities to all employees and applicants for employment without regard to race, religion, color, age, gender, national origin, sexual orientation, gender identity, disability, or any other characteristics that make you unique.","","https://www.indeed.com/cmp/Drivemode","","","","","","","","","","","",""
+"in-3b5cbffdd9c0af88","indeed","https://www.indeed.com/viewjob?jk=3b5cbffdd9c0af88","https://jobs.ashbyhq.com/Commure/ee0220cc-ecec-413f-a22a-4d4d229683de?utm_source=1eYd50dmRz","Senior Software Engineer - AI Integrations","Commure","Mountain View, CA, US","2026-06-18","fulltime","direct_data","yearly",170000.0,240000.0,"USD",False,"","","","","At Commure, we're building the AI Operating System for healthcare, the foundation that defines how care is delivered, documented, and financed. Our platform spans the full care journey: Ambient AI and Dictation eliminating documentation burden at the point of care, intelligent Agents automating patient and revenue workflows, and autonomous RCM processing billions in claims, all on a single AI\\-native platform integrated with 60\\+ EHRs.
+
+
+Healthcare carries a $1 trillion administrative burden and we're at the center of transforming it. Today, 500,000\\+ clinicians across 500\\+ healthcare organizations nationwide trust Commure to handle $25B\\+ in annual claims and support over 200 million patient interactions. Our latest $70M raise at a $7B valuation reflects the confidence the market has placed in this mission.
+
+
+Our team works directly alongside clinicians, not through layers of process, which means the gap between what you build and its impact on patient care is immediate. We move fast, deploy daily, and take full ownership from early thinking to production. If you're energized by hard problems, high stakes, and a team that holds itself to a high bar, you'll find your people here.
+
+
+The future of healthcare is being built right now. Come deliver this transformation.
+
+**About the Role**
+
+
+At Commure, the AI Integration Team plays a crucial role in supporting the company’s core products, Revenue Cycle Management (RCM) and Ambient, by ensuring seamless data flow between our platform and over 40 Electronic Medical Records (EMRs). This team is responsible for fetching vital Encounter and Appointment data from multiple EMRs and, when necessary, writing data back to these systems. The team's work ensures the interoperability and smooth exchange of healthcare data via HL7, enabling healthcare providers to deliver more efficient and accurate care while streamlining administrative processes. We're looking for a Senior Software Engineer who takes ownership end\\-to\\-end, moves fast, and wants their work to directly impact how care is delivered.
+
+ *This role will be Hybrid, based out of our Mountain View office 3 days a week.*
+
+**What You'll Do**
+
+* Design and implement complex integration solutions between our platform and third\\-party healthcare systems (EHRs, insurance providers, etc.) while ensuring high performance, reliability, and scalability.
+* Utilize the latest developments in LLM technology to automate the reverse\\-engineering of electronic health records.
+* Collaborate with cross\\-functional teams (product, engineering, and healthcare) to gather integration requirements, define technical approaches, and prioritize tasks based on business needs.
+* Contribute to the technical direction of the integration platform by proposing and implementing improvements to architecture, tools, and technologies.
+* Take ownership of end\\-to\\-end integration workflows, from design and development through to deployment and post\\-launch monitoring.
+* Identify and resolve performance bottlenecks, troubleshoot integration issues, and proactively improve the reliability of integrations in production environments.
+* Ensure all integration work adheres to healthcare compliance and security standards (e.g., HIPAA, HL7, FHIR) and collaborate with security teams to protect sensitive data.
+* Work closely with junior engineers to provide technical guidance and mentorship, helping them solve problems and ensuring high\\-quality code standards are followed.
+* Drive the implementation of best practices for integration development, including testing, error handling, version control, and continuous integration.
+* Collaborate with DevOps and QA teams to implement monitoring and alerting systems that ensure integration reliability and system health in production.
+* Stay up\\-to\\-date with industry trends in healthcare technology, integration patterns, and emerging tools, continuously suggesting and applying innovations that can improve system performance and integration capabilities.
+* Participate in agile development cycles, contributing to sprint planning, retrospectives, and maintaining a collaborative and efficient working environment
+
+**What You Have**
+
+* \\[Required] Bachelor’s or Master’s degree in Computer Science, Engineering, or a related field, or equivalent extensive experience
+* Professional software development industry experience
+* Proficiency in frontend languages like Javascript, HTML, CSS
+* Proficiency in backend languages like Python, Go, or C\\+\\+.
+* Experience including but not limited to Git, GCP / AWS, Docker, Kubernetes, relational and non\\-relational DBs, and monitoring/alerting tools
+* Proven track record of designing and implementing end\\-to\\-end solutions and making successful architectural decisions
+* Excellent communication and collaboration skills, with the ability to work in a fast\\-paced, dynamic environment.
+
+
+Please be aware that all official communication from us will come exclusively from email addresses ending in **@****getathelas.com**, **@****commure.com** or **@****augmedix.com**.Any emails from other domains are not affiliated with our organization.
+
+  
+
+Employees will act in accordance with the organization’s information security policies, to include but not limited to protecting assets from unauthorized access, disclosure, modification, destruction or interference nor execute particular security processes or activities. Employees will report to the information security office any confirmed or potential events or other risks to the organization. Employees will be required to attest to these requirements upon hire and on an annual basis.
+
+
+Compensation Range: $170K \\- $240K","","https://www.indeed.com/cmp/Commure","","","","","","","","","","","",""
+"in-23fd1239eeb3ec04","indeed","https://www.indeed.com/viewjob?jk=23fd1239eeb3ec04","https://jobs.ashbyhq.com/charge-robotics/925534e6-c2fd-4b54-90d6-11771c144575?utm_source=nKkx0bkbZg","Senior Robotics Software Engineer","Charge Robotics","San Leandro, CA, US","2026-06-18","fulltime","direct_data","yearly",175000.0,200000.0,"USD",False,"","","","","**About Charge Robotics:**
+--------------------------
+
+
+Charge Robotics is a Series A startup building robots that build solar farms.
+
+
+Demand for new solar projects is booming (1 ⁄ 5 of all the solar that exists in the US was installed last year!), but today’s construction companies can’t keep up due to limited labor resources.
+
+
+We thought this was insane, so we started working on robots to directly address this bottleneck and speed up the world’s transition to renewables.
+
+
+Charge is a fast\\-moving company, which means constant opportunities for learning and growth. You’ll have a large impact on the direction of our company, and will be compensated accordingly.
+
+
+We’re MIT\\-founded and backed by top generalist and climate tech investors, including Founders Fund, Energy Impact Partners, Lux Capital and Y Combinator (S21\\).
+
+
+If you’re excited to work on interesting problems with direct climate impact, you’re going to fit right in! Read more about Charge at the links below:
+
+* Fast Company – Solar Building Robots to Solve One of Climate's Biggest Problems
+* MIT News – Making solar projects cheaper and faster with portable factories
+* YouTube – full video of our Gen1 robots building a solar farm
+
+**About this role:**
+--------------------
+
+
+As a Senior Robotics Software Engineer at Charge Robotics, you'll be working full\\-stack and playing a direct role in deploying gigawatts of clean power generation.
+
+**What you'll be working on:**
+
+* Architecting, building, documenting, testing, and iterating on software for our robotic factory installation system
+* Developing perception, motion planning, and controls software that lets our robots operate reliably in unstructured field conditions.
+* Contributing to low\\-level software powering robotic systems in our factories and delivery vehicles, with emphasis on correctness and safety
+* Controlling industrial automation hardware including linear actuators, motors, and hydraulic systems
+
+**You:**
+
+* Are an experienced Python developer and comfortable with at least one lower\\-level language like C\\+\\+, with experience writing real\\-time, embedded, or robotics software
+* Know how to instrument and develop highly performant software as a member of a team, including writing clean code, documenting it, testing it, and using version control and CI
+* Have worked in a fast\\-paced startup environment before, and loved it
+* Are excited to work with (and occasionally safely climb into) giant robots
+* Have excellent written and verbal communication skills
+* Are based in or can relocate to the SF Bay Area, and able to work 4\\-5 days/week from our San Leandro HQ
+* Are open to \\~10% travel to field (solar construction sites) to work directly with our product in its deployment environment
+* Are excited to see your work deployed onto actual solar farms!
+
+**It'd also be nice if you:**
+
+* Have experience working with industrial robot arms, motion planning, or automation systems
+* Have a 4\\-year degree in computer science, robotics, or a related field
+* Gain satisfaction from personally playing a part in mitigating climate change
+
+
+Charge Robotics is an equal opportunity employer, and we value diversity at our company. We do not discriminate on the basis of race, religion, color, national origin, gender, sexual orientation, age, marital status, veteran status, or disability status.
+
+
+Compensation Range: $175K \\- $200K","","https://www.indeed.com/cmp/Charge-Robotics","","","","","","","","","","","",""
+"in-449cf45ea6eb2f3c","indeed","https://www.indeed.com/viewjob?jk=449cf45ea6eb2f3c","https://jobs.ashbyhq.com/firecrawl/e1543e63-bc33-48df-a823-24c3241748ee?utm_source=7Vk3jdXXKx","Forward Deployed Engineer (Integrations)","Firecrawl","San Francisco, CA, US","2026-06-18","fulltime","direct_data","yearly",160000.0,220000.0,"USD",False,"","","","","**Forward Deployed Engineer (Integrations)**
+============================================
+
+
+You'll work directly with customers to get Firecrawl integrated, running, and scaling inside their products. That means writing real code, debugging real systems, and turning customer needs into shipped solutions — fast. This is not a support role. It's a technical ownership role with a customer face.
+
+**Salary Range:** $160,000 to $220,000/year (Range shown is for U.S.\\-based employees in San Francisco, CA. Compensation outside the U.S. is adjusted fairly based on your country's cost of living.)
+
+**Equity Range:** Up to 0\\.10%
+
+**Location:** San Francisco, CA (or Bay Area)
+
+**Job Type:** Full\\-Time
+
+**Experience:** 3\\+ years or equivalent shipped systems
+
+**Visa:** US Citizenship/Visa required
+
+**About Firecrawl**
+===================
+
+
+Firecrawl is the easiest way to extract data from the web. Developers use us to reliably convert URLs into LLM\\-ready markdown or structured data with a single API call. In just over a year, we've hit 8 figures in ARR and 100k\\+ GitHub stars by building the fastest way for developers to get clean, structured web data.
+
+
+We're a small, fast\\-moving, technical team building essential infrastructure for the AI era. We ship fast and deep.
+
+**What You'll Do**
+==================
+
+* Own technical integration delivery for priority customers — from first API call through production scale
+* Write TypeScript/Node.js code to build, customize, and debug integrations with payments systems, cloud platforms, and third\\-party APIs
+* Debug complex real\\-world issues live with customers — crawling edge cases, data pipeline failures, infra constraints
+* Build reusable solutions and playbooks that turn one\\-off customer problems into repeatable wins for the team
+* Translate customer friction into clear product and engineering insights and route them to the right people
+* Work closely with core engineering on reliability, performance, and DX improvements driven by what you're seeing in the field
+
+**What We're Looking For**
+==========================
+
+**A strong TypeScript/Node.js engineer.** You write clean, production\\-quality code and you're fast. You've built integrations with external APIs and you understand what makes them brittle.
+
+**Experienced with payments and cloud platforms.** You've worked with Stripe or similar billing systems. You've integrated with GCP, Vercel, or comparable cloud providers. You don't need to Google the basics.
+
+**Solid on backend and data fundamentals.** You can design a system, model a schema, and reason about data at scale. You know when to reach for a relational database and when not to.
+
+**Security\\-aware.** You understand the common auth patterns — OAuth, API keys, JWTs — and you know where the traps are when integrating third\\-party systems.
+
+**High ownership with customers.** You're comfortable in ambiguous, high\\-stakes situations with real customers. You communicate clearly, set expectations honestly, and follow through.
+
+
+Backgrounds that often do well: integration or platform engineers, solutions engineers who write real code, early engineers at API\\-first startups who owned customer\\-facing technical work.
+
+**What We're NOT Looking For**
+==============================
+
+* Engineers who hand off customer problems to someone else after the first call
+* Solutions engineers who demo well but can't ship production code
+* Anyone who needs a fully\\-scoped ticket before they can start moving
+
+**A Note On Pace**
+==================
+
+
+We're a small team doing a lot. Roles here are loosely defined on purpose — you'll own things that don't have a clear owner yet, and that's a feature, not a bug. If you need your scope fully defined before you can move, this probably isn't the right fit. If you want to build something that matters inside one of the fastest\\-growing AI infrastructure companies in the world, let's talk.
+
+**Benefits \\& Perks**
+=====================
+
+**Available to all employees**
+------------------------------
+
+
+Salary that makes sense — $160,000–$220,000/year (SF, U.S.\\-based), based on impact, not tenure
+
+
+Own a piece — Up to 0\\.1% equity in what you're helping build
+
+
+Generous PTO — 15 days mandatory, anything after 24 days, just ask (holidays excluded); take the time you need to recharge
+
+
+Parental leave — 12 weeks fully paid, for moms and dads
+
+
+Wellness stipend — $100/month for the gym, therapy, massages, or whatever keeps you human
+
+
+Learning \\& Development — Expense up to $1,000/year toward anything that helps you grow professionally
+
+
+Team offsites — A change of scenery, minus the trust falls
+
+
+Sabbatical — 3 paid months off after 4 years, do something fun and new
+
+**Available to US\\-based full\\-time employees**
+-----------------------------------------------
+
+
+Full coverage, no red tape — Medical, dental, and vision (100% for employees, 50% for spouse/kids) — no weird loopholes, just care that works
+
+
+Life \\& Disability insurance — Employer\\-paid short\\-term disability, long\\-term disability, and life insurance — coverage for life's curveballs
+
+
+Supplemental options — Optional accident, critical illness, hospital indemnity, and voluntary life insurance for extra peace of mind
+
+
+Doctegrity telehealth — Talk to a doctor from your couch
+
+
+401(k) plan — Retirement might be a ways off, but future\\-you will thank you
+
+
+Pre\\-tax benefits — Access to FSAs and commuter benefits (US\\-only) to help your wallet out a bit
+
+
+Pet insurance — Because fur babies are family too
+
+**Available to SF\\-based employees**
+------------------------------------
+
+
+SF HQ perks — Snacks, drinks, team lunches, intense ping pong, and peak startup energy
+
+
+E\\-Bike transportation — A loaner electric bike to get you around the city, on us
+
+**Interview Process**
+=====================
+
+**Application Review** — Send us your work: integrations you've built, systems you've owned, or customer\\-facing technical projects you've shipped. A quick note on what excites you about this role specifically.
+
+**Intro Chat (\\~20 min)** — Quick alignment call. We'll talk about what you've built, how you work with customers under pressure, and what you'd want to tackle first.
+
+**Deep Dive Chat (\\~60 min)** — A hands\\-on integration problem. We're evaluating how you debug, how you communicate your reasoning, and how you make decisions when the requirements are incomplete.
+
+**Founder Chat (\\~30 min)** — Culture, pace, ownership, and how you like to work. Time for your questions too.
+
+**Paid Work Trial (1–2 weeks)** — Work on a real integration challenge with an actual customer use case. We evaluate on code quality, problem\\-solving, and how you handle ambiguity.
+
+**Decision** — We move fast after the trial.
+
+
+If you want to be the engineer who gets Firecrawl running inside the products that matter — and you're as comfortable with customers as you are with code — this is your shot.
+
+
+**Apply now.**
+
+
+Compensation Range: $160K \\- $220K","","https://www.indeed.com/cmp/Firecrawl","","","","","","","","","","","",""
+"in-fcea058808cb940f","indeed","https://www.indeed.com/viewjob?jk=fcea058808cb940f","https://www.amazon.jobs/jobs/10454327/software-development-engineer--ii-aws-data-processing-and-analytics-team-?cmpid=DA_INAD200785B","Software Development Engineer - II, AWS Data Processing and Analytics team","Amazon Web Services","East Palo Alto, CA, US","2026-06-17","fulltime","direct_data","yearly",165200.0,223600.0,"USD",False,"","","","","**DESCRIPTION**
+---------------
+
+
+We are building the next generation serverless analytics platform that executes Apace Spark, Python and other runtime engines. We are scaling the backend infrastructure to enable super\\-low latencies for workloads at a massive scale like never seen before. The teams owns both the product \\& backend and it's a unique experience.
+  
+
+  
+
+Top reasons to join our team:
+  
+
+* Be part of big data revolution in cloud
+* Be catalyst to deliver a truly disruptive product(s) that are growing rapidly
+* Learn how to build \\& operate distributed systems at massive scale
+* Solve unique and first\\-order problems in areas of Big Data, serverless computing, Distributed Systems and Machine Learning
+* You get to define, build, own, and run a service in high growth environment
+* Influence and build products that will leverage scale of resources to run serverless big data workloads
+
+  
+
+Utility Computing (UC)  
+
+AWS Utility Computing (UC) provides product innovations — from foundational services such as Amazon’s Simple Storage Service (S3\\) and Amazon Elastic Compute Cloud (EC2\\), to consistently released new product innovations that continue to set AWS’s services and features apart in the industry. As a member of the UC organization, you’ll support the development and management of Compute, Database, Storage, Internet of Things (Iot), Platform, and Productivity Apps services in AWS, including support for customers who require specialized security solutions for customers who require specialized security solutions for their cloud services.  
+
+  
+
+Key job responsibilities  
+
+Responsibilities:  
+
+* Translate functional and technical requirements into detailed architecture, design and extensible code
+* Technically lead a team of smart engineers on complex projects
+* Be an advocate of industry best\\-practices to produce reliable, fault\\-torrent and dependable code
+* Code and test complex system modules; develop and leverage frameworks to be effective and efficient
+* Participate in architecture, design and code reviews to maintain our high development standards
+* Own system architecture, scalability, reliability, and performance
+* Collaborate and influence other teams to deliver and operate large scale, distributed services in the cloud
+* Mentor other engineers, defining our challenging technical culture, and helping to build a fast\\-growing team
+
+  
+
+About the team  
+
+About AWS
+  
+
+AWS values diverse experiences. Even if you do not meet all of the preferred qualifications and skills listed in the job description, we encourage candidates to apply. If your career is just starting, hasn’t followed a traditional path, or includes alternative experiences, don’t let it stop you from applying.
+  
+
+  
+
+Why AWS? Amazon Web Services (AWS) is the world’s most comprehensive and broadly adopted cloud platform. We pioneered cloud computing and never stopped innovating — that’s why customers from the most successful startups to Global 500 companies trust our robust suite of products and services to power their businesses.
+  
+
+  
+
+Inclusive Team Culture Here at AWS, it’s in our nature to learn and be curious. Our employee\\-led affinity groups foster a culture of inclusion that empower us to be proud of our differences. Ongoing events and learning experiences, including our Conversations on Race and Ethnicity (CORE) and AmazeCon conferences, inspire us to never stop embracing our uniqueness.
+  
+
+  
+
+Mentorship \\& Career Growth We’re continuously raising our performance bar as we strive to become Earth’s Best Employer. That’s why you’ll find endless knowledge\\-sharing, mentorship and other career\\-advancing resources here to help you develop into a better\\-rounded professional.
+  
+
+  
+
+Work/Life Balance We value work\\-life harmony. Achieving success at work should never come at the expense of sacrifices at home, which is why we strive for flexibility as part of our working culture. When we feel supported in the workplace and at home, there’s nothing we can’t achieve in the cloud.**BASIC QUALIFICATIONS**
+------------------------
+
+* 3\\+ years of non\\-internship professional software development experience
+* 2\\+ years of non\\-internship design or architecture (design patterns, reliability and scaling) of new and existing systems experience
+* Experience programming with at least one software programming language
+
+**PREFERRED QUALIFICATIONS**
+----------------------------
+
+* 5\\+ years of full software development life cycle, including coding standards, code reviews, source control management, build processes, testing, and operations experience
+* Bachelor's degree in computer science or equivalent
+
+  
+
+Amazon is an equal opportunity employer and does not discriminate on the basis of protected veteran status, disability, or other legally protected status.  
+
+  
+
+Los Angeles County applicants: Job duties for this position include: work safely and cooperatively with other employees, supervisors, and staff; adhere to standards of excellence despite stressful conditions; communicate effectively and respectfully with employees, supervisors, and staff to ensure exceptional customer service; and follow all federal, state, and local laws and Company policies. Criminal history may have a direct, adverse, and negative relationship with some of the material job duties of this position. These include the duties and responsibilities listed above, as well as the abilities to adhere to company policies, exercise sound judgment, effectively manage stress and work safely and respectfully with others, exhibit trustworthiness and professionalism, and safeguard business operations and the Company’s reputation. Pursuant to the Los Angeles County Fair Chance Ordinance, we will consider for employment qualified applicants with arrest and conviction records.  
+
+  
+
+Our inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit https://amazon.jobs/content/en/how\\-we\\-hire/accommodations for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner.  
+
+The base salary range for this position is listed below. Your Amazon package will include sign\\-on payments and restricted stock units (RSUs). Final compensation will be determined based on factors including experience, qualifications, and location. Amazon also offers comprehensive benefits including health insurance (medical, dental, vision, prescription, Basic Life \\& AD\\&D insurance and option for Supplemental life plans, EAP, Mental Health Support, Medical Advice Line, Flexible Spending Accounts, Adoption and Surrogacy Reimbursement coverage), 401(k) matching, paid time off, and parental leave. Learn more about our benefits at https://amazon.jobs/en/benefits.
+
+  
+
+USA, CA, East Palo Alto \\- 165,200\\.00 \\- 223,600\\.00 USD annually","","https://www.indeed.com/cmp/Amazon-Web-Services-05cb4ad1","https://d2q79iu7y748jz.cloudfront.net/s/_squarelogo/256x256/744e8603d216350c9c1d21837f2ed7a6","https://aws.amazon.com/careers/why-aws/","Seattle, WA","Decline to state","more than $10B (USD)","Amazon Web Services (AWS) offers the world’s most comprehensive and broadly adopted cloud platform, with over 200 powerful services that enable our customers and our people to make more of an impact. ","","","","","",""
+"in-308a2b018447e294","indeed","https://www.indeed.com/viewjob?jk=308a2b018447e294","https://www.amazon.jobs/jobs/10454356/software-development-engineer--big-data-aws-elastic-mapreduce-emr-emr-eks?cmpid=DA_INAD200785B","Software Development Engineer – Big Data, AWS Elastic MapReduce (EMR), EMR EKS","Amazon.com","East Palo Alto, CA, US","2026-06-16","fulltime","direct_data","yearly",165200.0,223600.0,"USD",False,"","","","","**DESCRIPTION**
+---------------
+
+
+Want to change the world with Big Data and Analytics? Come join us on the Amazon Web services (AWS) Elastic MapReduce (EMR) team!  
+
+EMR is a massively scaled distributed service that gives users fast and predictable Big Data performance with clusters running Hadoop, Hive, Pig, Impala, Spark, Presto, HBase and more, with the ability to effortlessly scale up and down as needed. We run millions of customer clusters, enabling processing on vast datasets.  
+
+  
+
+We are developing innovative new features including the next\\-generation cluster management system, real\\-time processing for big data and intuitive ways of interacting with data, and we’re looking for top engineers to build them from the ground up.  
+
+This is a hands\\-on position where you will be do everything from designing and building extremely stable components and features for the savviest customers in the business to help them get the best results.  
+
+  
+
+You will have a chance to work with the open source community and contribute significant portions its software to open source projects possibly including Hadoop, Spark, Pig and Hbase. You need to not only be a top software developer with excellent programming skills, an understanding of big data and parallelization, and a stellar record of delivery but also excel at leadership and customer obsession and have a real passion for massive\\-scale computing. If you want to truly test your mettle against the hardest challenges in distributed systems to build solutions for large scale problems in a wide variety of domains, come join our group.  
+
+  
+
+Utility Computing (UC)  
+
+AWS Utility Computing (UC) provides product innovations — from foundational services such as Amazon’s Simple Storage Service (S3\\) and Amazon Elastic Compute Cloud (EC2\\), to consistently released new product innovations that continue to set AWS’s services and features apart in the industry. As a member of the UC organization, you’ll support the development and management of Compute, Database, Storage, Internet of Things (Iot), Platform, and Productivity Apps services in AWS, including support for customers who require specialized security solutions for customers who require specialized security solutions for their cloud services.  
+
+  
+
+Key job responsibilities  
+
+* Translation of complex functional and technical requirements into detailed architecture and design
+* Deliver systems and features with top\\-notch quality, on time
+* Develop new technologies for monitoring production clusters
+* Own the software development process end\\-to\\-end, including: working with engineers and product managers to develop requirements; designing, architecting, planning, implementing, and testing new systems and features; deploying, and operating the production EMR systems.
+
+  
+
+About the team  
+
+About AWS
+  
+
+AWS values diverse experiences. Even if you do not meet all of the preferred qualifications and skills listed in the job description, we encourage candidates to apply. If your career is just starting, hasn’t followed a traditional path, or includes alternative experiences, don’t let it stop you from applying.
+  
+
+  
+
+Why AWS? Amazon Web Services (AWS) is the world’s most comprehensive and broadly adopted cloud platform. We pioneered cloud computing and never stopped innovating — that’s why customers from the most successful startups to Global 500 companies trust our robust suite of products and services to power their businesses.
+  
+
+  
+
+Inclusive Team Culture Here at AWS, it’s in our nature to learn and be curious. Our employee\\-led affinity groups foster a culture of inclusion that empower us to be proud of our differences. Ongoing events and learning experiences, including our Conversations on Race and Ethnicity (CORE) and AmazeCon conferences, inspire us to never stop embracing our uniqueness.
+  
+
+  
+
+Mentorship \\& Career Growth We’re continuously raising our performance bar as we strive to become Earth’s Best Employer. That’s why you’ll find endless knowledge\\-sharing, mentorship and other career\\-advancing resources here to help you develop into a better\\-rounded professional.
+  
+
+  
+
+Work/Life Balance We value work\\-life harmony. Achieving success at work should never come at the expense of sacrifices at home, which is why we strive for flexibility as part of our working culture. When we feel supported in the workplace and at home, there’s nothing we can’t achieve in the cloud.**BASIC QUALIFICATIONS**
+------------------------
+
+* 3\\+ years of non\\-internship professional software development experience
+* 2\\+ years of non\\-internship design or architecture (design patterns, reliability and scaling) of new and existing systems experience
+* Experience programming with at least one software programming language
+
+**PREFERRED QUALIFICATIONS**
+----------------------------
+
+* 3\\+ years of full software development life cycle, including coding standards, code reviews, source control management, build processes, testing, and operations experience
+* Bachelor's degree in computer science or equivalent
+
+  
+
+Amazon is an equal opportunity employer and does not discriminate on the basis of protected veteran status, disability, or other legally protected status.  
+
+  
+
+Los Angeles County applicants: Job duties for this position include: work safely and cooperatively with other employees, supervisors, and staff; adhere to standards of excellence despite stressful conditions; communicate effectively and respectfully with employees, supervisors, and staff to ensure exceptional customer service; and follow all federal, state, and local laws and Company policies. Criminal history may have a direct, adverse, and negative relationship with some of the material job duties of this position. These include the duties and responsibilities listed above, as well as the abilities to adhere to company policies, exercise sound judgment, effectively manage stress and work safely and respectfully with others, exhibit trustworthiness and professionalism, and safeguard business operations and the Company’s reputation. Pursuant to the Los Angeles County Fair Chance Ordinance, we will consider for employment qualified applicants with arrest and conviction records.  
+
+  
+
+Our inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit https://amazon.jobs/content/en/how\\-we\\-hire/accommodations for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner.  
+
+The base salary range for this position is listed below. Your Amazon package will include sign\\-on payments and restricted stock units (RSUs). Final compensation will be determined based on factors including experience, qualifications, and location. Amazon also offers comprehensive benefits including health insurance (medical, dental, vision, prescription, Basic Life \\& AD\\&D insurance and option for Supplemental life plans, EAP, Mental Health Support, Medical Advice Line, Flexible Spending Accounts, Adoption and Surrogacy Reimbursement coverage), 401(k) matching, paid time off, and parental leave. Learn more about our benefits at https://amazon.jobs/en/benefits.
+
+  
+
+USA, CA, East Palo Alto \\- 165,200\\.00 \\- 223,600\\.00 USD annually","Internet And Software","https://www.indeed.com/cmp/Amazon.com","https://d2q79iu7y748jz.cloudfront.net/s/_squarelogo/256x256/3e9d43f5c277de169808abdcaf49ba2c","https://www.amazon.jobs","440 Terry Ave N, Seattle, WA, United States, Washington","10,000+","more than $10B (USD)","Our mission is to be Earth's most customer-centric company.","","","","","",""
+"in-c3ae485c01a7a5a2","indeed","https://www.indeed.com/viewjob?jk=c3ae485c01a7a5a2","https://jsv3.recruitics.com/redirect?rx_cid=3427&rx_jobId=200667446-0836&rx_url=https%3A%2F%2Fjobs.apple.com%2Fen-us%2Fdetails%2F200667446-0836%2Fdevops-build-and-tools-engineer-special-projects%3Fboard_id%3DJB001%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D122365%26rx_id%3D2e457438-6c6b-11f1-9561-634e08bbdf20%26rx_job%3D200667446-0836%26rx_medium%3Dcpc%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20260620T180412Z%26rx_vp%3Dcpc%26team%3DSFTWR","DevOps Build and Tools Engineer - Special Projects","Apple","Cupertino, CA, US","2026-06-15","","direct_data","yearly",147400.0,272100.0,"USD",False,"","","","","Imagine what you could do here. At Apple, great ideas have a way of becoming great products, services, and customer experiences very quickly. Bring passion and dedication to your job and there's no telling what you could accomplish. Apple's Special Projects team is looking for a DevOps Build and Tools Engineer. We are passionate about continuously improving the way we enable the software development lifecycle. The successful candidate will enjoy using technology to automate and improve in a meaningful and dynamic environment.  
+
+  
+
+**Description**  
+
+  
+
+* Develop and maintain tools to help the engineering teams improve productivity.
+
+  
+
+* Develop and improve on our CI build pipeline.
+
+  
+
+* Collaborate with cross functional teams to improve the development and release process.
+
+  
+
+**Preferred Qualifications**  
+
+  
+
+Minimum of 3 years of experience in DevOps or Build Engineering  
+
+  
+
+Familiar with the software development lifecycle and the software release process  
+
+  
+
+Experience with a continuous integration platform such as Jenkins  
+
+  
+
+Experience with SCM tools, such as Git  
+
+  
+
+Familiar with container technologies like Docker and Kubernetes  
+
+  
+
+Proficient in one modern web backend stack (e.g., FastAPI, NodeJS, Go)  
+
+  
+
+Experience with Xcode and creating applications for iOS, macOS and other Apple platforms a plus  
+
+  
+
+**Minimum Qualifications**  
+
+  
+
+Strong debugging and problem solving skills  
+
+  
+
+Clear and concise verbal and written communication skills  
+
+  
+
+Proficient in scripting languages such as Python and Bash  
+
+  
+
+Passionate about Build Engineering, DevOps principles, and software automation  
+
+  
+
+Experience with developing/deploying AI agents and creating/leveraging Generative AI developer tooling  
+
+  
+
+B.S./M.S. in Computer Science, or equivalent degree  
+
+  
+
+**Pay \\& Benefits**  
+
+  
+
+At Apple, base pay is one part of our total compensation package and is determined within a range. This provides the opportunity to progress as you grow and develop within a role. The base pay range for this role is between $147,400 and $272,100, and your base pay will depend on your skills, qualifications, experience, and location.  
+
+  
+
+Apple employees also have the opportunity to become an Apple shareholder through participation in Apple's discretionary employee stock programs. Apple employees are eligible for discretionary restricted stock unit awards, and can purchase Apple stock at a discount if voluntarily participating in Apple's Employee Stock Purchase Plan. You'll also receive benefits including: Comprehensive medical and dental coverage, retirement benefits, a range of discounted products and free services, and for formal education related to advancing your career at Apple, reimbursement for certain educational expenses \\- including tuition. Additionally, this role might be eligible for discretionary bonuses or commission payments as well as relocation. Learn more about Apple Benefits  
+
+  
+
+Note: Apple benefit, compensation and employee stock programs are subject to eligibility requirements and other terms of the applicable plan or program.","","https://www.indeed.com/cmp/Apple","https://d2q79iu7y748jz.cloudfront.net/s/_squarelogo/256x256/0543909b7f6029855455e1cbb6a02a7f","http://www.apple.com","Cupertino, CA","10,000+","more than $10B (USD)","This is where you can do the best work of your life.","","","","","",""
+"in-68b8e4954337ea17","indeed","https://www.indeed.com/viewjob?jk=68b8e4954337ea17","https://jsv3.recruitics.com/redirect?rx_cid=3427&rx_jobId=200668853-0836&rx_url=https%3A%2F%2Fjobs.apple.com%2Fen-us%2Fdetails%2F200668853-0836%2Fdarwin-runtime-engineer-core-os%3Fboard_id%3DJB001%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D122365%26rx_id%3D29295179-6c6b-11f1-9561-bf6ac8585c6a%26rx_job%3D200668853-0836%26rx_medium%3Dcpc%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20260620T180412Z%26rx_vp%3Dcpc%26team%3DSFTWR","Darwin Runtime Engineer, Core OS","Apple","Cupertino, CA, US","2026-06-15","","direct_data","yearly",126800.0,220900.0,"USD",False,"","","","","The people here at Apple don’t just build products, we build the kind of wonder that revolutionise entire industries. Imagine what you could do here! Do you have a passion for understanding how each line of code affects all the others? In the Core Operating Systems group ensuring the OS is inseparable from each device’s identity as a whole. That’s because this group is committed to building fully integrated operating systems that combine hardware, software, and apps into a single Apple experience. Your dedication to cross\\-disciplinary collaboration will help develop groundbreaking technologies, such as iOS, macOS, watchOS, and tvOS. By crafting these distinct, complete user experiences, you’ll continue to uphold and advance the excellence people expect from Apple devices! The Darwin Runtime team in Core OS is looking for enthusiastic engineers interested in developing low\\-level system technologies for Apple’s operating systems.  
+
+  
+
+**Description**  
+
+  
+
+The Darwin Runtime team is responsible for building the low\\-level runtime technologies like Grand Central Dispatch (GCD), secure inter\\-process communication systems, memory allocator, threading library, and concurrency and synchronization primitives. The team operates at the intersection of operating systems, programming language design, systems security, and high\\-performance computing. As a Software Engineer on the team, you'll work closely with kernel engineers, security architects, and framework developers to deliver foundational technologies that enable Apple's next\\-generation computing platforms.The ideal candidate should be self\\-motivated and effective in operating independently, with a desire to learn and develop technical leadership. Team members are welcome and encouraged to participate in design discussions, code reviews, and development across multiple technologies. Our environment fosters technical innovation, meaningful technology ownership, and a liberating amount of autonomy!  
+
+  
+
+"",""responsibilities"":""You will be responsible for working on a range of technologies that form the foundation of Apple’s operating systems. The work would include responsibilities such as:  
+
+  
+
+Design and implement new features and APIs for Darwin Runtime technologies like GCD, XPC, pthread, and malloc  
+
+  
+
+Design and implement IDL compiler frontend and backend systems, including lexical analysis, parsing, semantic analysis, and code generation for both C and Swift targets  
+
+  
+
+Develop and maintain high\\-performance runtime libraries that handle secure communication, memory management, and component lifecycle across different execution environments  
+
+  
+
+Optimize code generation, runtime performance, and memory usage to meet strict performance requirements for low\\-level systems  
+
+  
+
+An engineer in the Secure Runtime team would regularly:  
+
+  
+
+Participate in all phases of software development cycle: from problem definition and design, through implementation, testing, and debugging  
+
+  
+
+Diagnose and resolve issues across different layers of the stack  
+
+  
+
+Work with cross functional teams to enable developer and product requirements  
+
+  
+
+**Preferred Qualifications**  
+
+  
+
+Experience with compiler design, including lexical analysis, parsing, semantic analysis, and code generation  
+
+  
+
+Knowledge of capability\\-based security models, sandboxing, and secure IPC mechanisms  
+
+  
+
+Knowledge of operating system implementation, hardware architecture and assembly programming  
+
+  
+
+Knowledge of Swift or Objective\\-C  
+
+  
+
+Skilled at interface and/or API design  
+
+  
+
+Experience with lldb or gdb  
+
+  
+
+**Minimum Qualifications**  
+
+  
+
+BS or MS in Computer Science or equivalent degree  
+
+  
+
+0\\-3\\+ years of relevant industry experience in low level systems programming  
+
+  
+
+Passion for low\\-level system technologies  
+
+  
+
+Fluency in the C programming language  
+
+  
+
+Experience with UNIX\\-like systems  
+
+  
+
+System design and architecture skills  
+
+  
+
+Strong understanding of operating system fundamentals like threading, synchronization primitives, inter\\-process communication, scheduling, and virtual memory  
+
+  
+
+Excellent collaborative skills, with the ability to work with a team to design system architecture  
+
+  
+
+**Pay \\& Benefits**  
+
+  
+
+At Apple, base pay is one part of our total compensation package and is determined within a range. This provides the opportunity to progress as you grow and develop within a role. The base pay range for this role is between $126,800 and $220,900, and your base pay will depend on your skills, qualifications, experience, and location.  
+
+  
+
+Apple employees also have the opportunity to become an Apple shareholder through participation in Apple's discretionary employee stock programs. Apple employees are eligible for discretionary restricted stock unit awards, and can purchase Apple stock at a discount if voluntarily participating in Apple's Employee Stock Purchase Plan. You'll also receive benefits including: Comprehensive medical and dental coverage, retirement benefits, a range of discounted products and free services, and for formal education related to advancing your career at Apple, reimbursement for certain educational expenses \\- including tuition. Additionally, this role might be eligible for discretionary bonuses or commission payments as well as relocation. Learn more about Apple Benefits  
+
+  
+
+Note: Apple benefit, compensation and employee stock programs are subject to eligibility requirements and other terms of the applicable plan or program.","","https://www.indeed.com/cmp/Apple","https://d2q79iu7y748jz.cloudfront.net/s/_squarelogo/256x256/0543909b7f6029855455e1cbb6a02a7f","http://www.apple.com","Cupertino, CA","10,000+","more than $10B (USD)","This is where you can do the best work of your life.","","","","","",""
+"in-010a69b9f9587cf9","indeed","https://www.indeed.com/viewjob?jk=010a69b9f9587cf9","https://jsv3.recruitics.com/redirect?rx_cid=3427&rx_jobId=200668959-3956&rx_url=https%3A%2F%2Fjobs.apple.com%2Fen-us%2Fdetails%2F200668959-3956%2Fsenior-computer-vision-machine-learning-engineer-3d-vision-perception%3Fboard_id%3DJB001%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D122365%26rx_id%3D2af73331-6c6b-11f1-9561-8debace607c1%26rx_job%3D200668959-3956%26rx_medium%3Dcpc%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20260620T180412Z%26rx_vp%3Dcpc%26team%3DMLAI","Senior Computer Vision / Machine Learning Engineer - 3D Vision & Perception","Apple","Sunnyvale, CA, US","2026-06-15","","direct_data","yearly",181100.0,318400.0,"USD",False,"","","","","Apple is where individual imaginations gather together, committing to the values that lead to great work. Every new product we build or service we create is the result of us making each other’s ideas stronger. That happens because every one of us shares a belief that we can make something wonderful and share it with the world, changing lives for the better. It’s the diversity of our people and their thinking that inspires the innovation that runs through everything we do. When we bring everybody in, we can do the best work of our lives. Here, you’ll do more than join something \\- you’ll add something!  
+
+  
+
+We are a team of computer vision and machine learning (CVML) engineers building real\\-time 3D perception and input systems for future Apple products. We are looking for a strong CVML engineer with both 3D geometry and ML background, optimally with experience in 3D rigid/non\\-rigid object tracking, sensor fusion, or SLAM/VIO. In this role, you will help design, build, and ship core 3D perception and input technologies used by millions of users.  
+
+  
+
+**Description**  
+
+  
+
+You will work closely with CVML researchers and engineers to develop world\\-class perception, spatial input, and 3D tracking algorithms and software. The role focuses on inventing and implementing state of the art CVML algorithms to solve cutting edge problems. As a member of a fast\\-paced team, you have the unique and rewarding opportunity to shape upcoming products that will delight and inspire millions of people every day."",""responsibilities"":""Invent and implement state\\-of\\-the\\-art CV/ML algorithms for perception and 3D tracking  
+
+  
+
+Design robust, efficient solutions optimized for mobile and on\\-device hardware  
+
+  
+
+Collaborate across software, hardware, and systems teams to ensure efficient end\\-to\\-end pipelines and effective use of Apple silicon  
+
+  
+
+Iterate quickly based on data, feedback, and system constraints  
+
+  
+
+Contribute to technical direction and roadmaps for next\\-generation perception and AI capabilities  
+
+  
+
+Translate research ideas into production\\-quality systems and integrations  
+
+  
+
+**Preferred Qualifications**  
+
+  
+
+PhD in computer vision, machine learning, robotics, or related fields  
+
+  
+
+Experience across both classical 3D computer vision and deep learning  
+
+  
+
+Familiarity with visual\\-inertial or multi\\-sensor fusion  
+
+  
+
+Strong C\\+\\+ and systems engineering skills, with experience delivering robust, efficient algorithms  
+
+  
+
+Self\\-motivated with a proven record of prioritization and on\\-time delivery  
+
+  
+
+**Minimum Qualifications**  
+
+  
+
+Bachelor’s degree with 5\\+ years of relevant industry experience  
+
+  
+
+Strong foundation in computer vision in one or multiple of these areas, including 3D rigid/non\\-rigid object tracking, multi\\-view geometry, and visual\\-inertial odometry (VIO)  
+
+  
+
+Proficiency in Python and deep learning frameworks such as PyTorch  
+
+  
+
+**Pay \\& Benefits**  
+
+  
+
+At Apple, base pay is one part of our total compensation package and is determined within a range. This provides the opportunity to progress as you grow and develop within a role. The base pay range for this role is between $181,100 and $318,400, and your base pay will depend on your skills, qualifications, experience, and location.  
+
+  
+
+Apple employees also have the opportunity to become an Apple shareholder through participation in Apple's discretionary employee stock programs. Apple employees are eligible for discretionary restricted stock unit awards, and can purchase Apple stock at a discount if voluntarily participating in Apple's Employee Stock Purchase Plan. You'll also receive benefits including: Comprehensive medical and dental coverage, retirement benefits, a range of discounted products and free services, and for formal education related to advancing your career at Apple, reimbursement for certain educational expenses \\- including tuition. Additionally, this role might be eligible for discretionary bonuses or commission payments as well as relocation. Learn more about Apple Benefits  
+
+  
+
+Note: Apple benefit, compensation and employee stock programs are subject to eligibility requirements and other terms of the applicable plan or program.","","https://www.indeed.com/cmp/Apple","https://d2q79iu7y748jz.cloudfront.net/s/_squarelogo/256x256/0543909b7f6029855455e1cbb6a02a7f","http://www.apple.com","Cupertino, CA","10,000+","more than $10B (USD)","This is where you can do the best work of your life.","","","","","",""
+"in-3b9c442e6fb61ebc","indeed","https://www.indeed.com/viewjob?jk=3b9c442e6fb61ebc","https://jsv3.recruitics.com/redirect?rx_cid=3427&rx_jobId=200668457-0836&rx_url=https%3A%2F%2Fjobs.apple.com%2Fen-us%2Fdetails%2F200668457-0836%2Fhaptics-firmware-engineer%3Fboard_id%3DJB001%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D122365%26rx_id%3D2bae0056-6c6b-11f1-9561-8d22714374e5%26rx_job%3D200668457-0836%26rx_medium%3Dcpc%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20260620T180412Z%26rx_vp%3Dcpc%26team%3DHRDWR","Haptics Firmware Engineer","Apple","Cupertino, CA, US","2026-06-15","","direct_data","yearly",147400.0,272100.0,"USD",False,"","","","","We are looking for a creative, motivated, and passionate embedded software engineer to develop Taptic Engine firmware for next\\-generation Apple products, including iPhone, Watch, and Mac. Come join a tightly\\-integrated team of hardworking engineers to deliver world\\-class haptic experiences that will be enjoyed by millions of customers. In this role you’ll collaborate with teams across the company, including Hardware, Software, QA, and Design.  
+
+  
+
+**Description**  
+
+  
+
+As a firmware engineer in haptics, you will work on all stages of the product development cycle with a vertically\\-integrated technology team.  
+
+  
+
+You will bring up proof\\-of\\-concept prototypes and demos to help Design teams explore and evaluate new interactions  
+
+  
+
+To ensure we craft well\\-considered features, you will architect low\\-latency, end\\-to\\-end haptics solutions with touch/force sensors by collecting requirements, constructing block diagrams, and reviewing hardware schematics; you will also negotiate and specify communication protocols, operating modes, and feature requirements with software driver teams  
+
+  
+
+You will develop and document firmware features on prototype hardware and custom silicon, integrating actuator control algorithms with tight real\\-time requirements using DSP concepts, while working with factory teams to meet test and calibration requirements  
+
+  
+
+To meet our especially high quality bar, you will bench\\-test firmware to ensure it meets performance, power, and thermal requirements; and you will debug and root cause issues with QA to deliver high\\-quality, robust firmware to production  
+
+  
+
+**Preferred Qualifications**  
+
+  
+
+M.S. with advanced courses in Embedded Systems, Controls, and/or Signal Processing  
+
+  
+
+Working knowledge of closed\\-loop control systems and experience implementing low\\-level control algorithms in embedded environments preferred  
+
+  
+
+Development of production DSP or FPGA firmware for haptic or audio applications preferred  
+
+  
+
+**Minimum Qualifications**  
+
+  
+
+B.S. in CS/CE/ECE or related fields and 3\\+ years relevant industry experience  
+
+  
+
+Expertise in C or C\\+\\+ for embedded systems  
+
+  
+
+Experience interfacing microcontrollers with sensors and actuators (e.g. LRA, VCA, Piezo)  
+
+  
+
+Knowledge of embedded peripherals / protocols (e.g. DMA, USB, UART, SPI, I2C)  
+
+  
+
+Ability to apply software best\\-practices to firmware design in bare\\-metal or RTOS environments  
+
+  
+
+Board bring\\-up and debug skills with JTAG, mixed\\-signal oscilloscopes, and/or logic analyzers  
+
+  
+
+Experience with AI\\-assisted development tools and LLM applications in software / firmware development  
+
+  
+
+Independent work ethic with strong attention to detail  
+
+  
+
+Excellent communication and teamwork skills  
+
+  
+
+**Pay \\& Benefits**  
+
+  
+
+At Apple, base pay is one part of our total compensation package and is determined within a range. This provides the opportunity to progress as you grow and develop within a role. The base pay range for this role is between $147,400 and $272,100, and your base pay will depend on your skills, qualifications, experience, and location.  
+
+  
+
+Apple employees also have the opportunity to become an Apple shareholder through participation in Apple's discretionary employee stock programs. Apple employees are eligible for discretionary restricted stock unit awards, and can purchase Apple stock at a discount if voluntarily participating in Apple's Employee Stock Purchase Plan. You'll also receive benefits including: Comprehensive medical and dental coverage, retirement benefits, a range of discounted products and free services, and for formal education related to advancing your career at Apple, reimbursement for certain educational expenses \\- including tuition. Additionally, this role might be eligible for discretionary bonuses or commission payments as well as relocation. Learn more about Apple Benefits  
+
+  
+
+Note: Apple benefit, compensation and employee stock programs are subject to eligibility requirements and other terms of the applicable plan or program.","","https://www.indeed.com/cmp/Apple","https://d2q79iu7y748jz.cloudfront.net/s/_squarelogo/256x256/0543909b7f6029855455e1cbb6a02a7f","http://www.apple.com","Cupertino, CA","10,000+","more than $10B (USD)","This is where you can do the best work of your life.","","","","","",""
+"in-ebb2462346a869d7","indeed","https://www.indeed.com/viewjob?jk=ebb2462346a869d7","https://jsv3.recruitics.com/redirect?rx_cid=3427&rx_jobId=200668719-3956&rx_url=https%3A%2F%2Fjobs.apple.com%2Fen-us%2Fdetails%2F200668719-3956%2Fsoftware-performance-engineer-vision-products-group%3Fboard_id%3DJB001%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D122365%26rx_id%3D2c10ba2a-6c6b-11f1-9561-35bc28828d4d%26rx_job%3D200668719-3956%26rx_medium%3Dcpc%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20260620T180412Z%26rx_vp%3Dcpc%26team%3DSFTWR","Software Performance Engineer, Vision Products Group","Apple","Sunnyvale, CA, US","2026-06-15","","direct_data","yearly",147400.0,272100.0,"USD",False,"","","","","The Vision Product Group is working on exciting new technologies. We are looking for a driven and dedicated performance engineer. This team is building the core foundational platform for some of Apple's most advanced technologies in spatial computing. As part of our creative organization, you will have a uniquely rewarding opportunity to craft future products that will delight and inspire millions of people every day.  
+
+  
+
+**Description**  
+
+  
+
+This role focuses on optimizing AR/VR system software to deliver high\\-performance, low\\-latency, and visually buttery\\-smooth immersive experiences on custom hardware. You will analyze and improve performance across the full stack\\-including rendering, GPU/graphics, runtime, OS, and hardware\\-to ensure smooth frame rates, minimal motion\\-to\\-photon latency, and scalable real\\-time performance. The work combines deep performance investigation, systems optimization, and AI\\-assisted tooling to push the boundaries of spatial computing."",""responsibilities"":""Optimize system software to improve performance, efficiency, and scalability on custom hardware platforms.  
+
+  
+
+Develop AI tooling for Perf and apply AI technologies and automation tools to accelerate performance analysis, improve workflows, and solve engineering challenges.  
+
+  
+
+Analyze performance data to identify bottlenecks, root\\-cause regressions, and validate optimization improvements.  
+
+  
+
+Define user\\-centric, resource\\-utilization, and efficiency metrics to guide performance analysis and optimization efforts.  
+
+  
+
+Develop instrumentation, profiling workflows, and custom tools to improve observability, debugging, and engineering productivity.  
+
+  
+
+Evaluate multiple optimization approaches, make data\\-driven trade\\-off decisions, and experiment with new performance improvement strategies.  
+
+  
+
+Collaborate across teams to investigate complex issues, communicate with leadership about technical findings, and share performance best practices.  
+
+  
+
+Design performance tests, benchmarking frameworks, and dashboards to continuously monitor performance health.  
+
+  
+
+**Preferred Qualifications**  
+
+  
+
+Experience with macOS/iOS kernel, drivers, compilers, runtimes, or embedded systems.  
+
+  
+
+Experience analyzing and optimizing graphics, gaming, or real\\-time interactive application performance.  
+
+  
+
+Experience using GPU profiling and performance analysis tools to identify rendering bottlenecks, GPU stalls, memory inefficiencies, and synchronization issues.  
+
+  
+
+Experience optimizing frame time, frame rate, input latency, power efficiency, and thermal behavior for interactive applications.  
+
+  
+
+Understanding of AR/VR performance challenges, including motion\\-to\\-photon latency, frame stability, asynchronous processing, and maintaining a smooth immersive user experience.  
+
+  
+
+Familiarity with Computer Vision, Transformers, and LLM architectures. Knowledge of AI/ML fundamentals including model evaluation and deployment/inference.  
+
+  
+
+**Minimum Qualifications**  
+
+  
+
+A minimum B.S. degree in Computer Science, Computer Engineering, Electrical Engineering, or a related technical field, or equivalent practical experience.  
+
+  
+
+2\\+ years of experience in software development, system software, performance engineering, or a related technical area.  
+
+  
+
+Experience programming in one or more languages such as C, C\\+\\+, Python, or similar languages.  
+
+  
+
+Understanding of computer architecture, operating systems, memory hierarchy, concurrency, and software performance fundamentals.  
+
+  
+
+Experience analyzing software performance using profiling, tracing, benchmarking, and performance analysis tools.  
+
+  
+
+Ability to quickly learn new software stacks, technologies, and performance methodologies.  
+
+  
+
+Demonstrated ability to communicate technical findings clearly and collaborate effectively with cross\\-functional teams.  
+
+  
+
+Familiarity with AI\\-assisted development tools and willingness to adopt emerging AI technologies to improve engineering effectiveness.  
+
+  
+
+**Pay \\& Benefits**  
+
+  
+
+At Apple, base pay is one part of our total compensation package and is determined within a range. This provides the opportunity to progress as you grow and develop within a role. The base pay range for this role is between $147,400 and $272,100, and your base pay will depend on your skills, qualifications, experience, and location.  
+
+  
+
+Apple employees also have the opportunity to become an Apple shareholder through participation in Apple's discretionary employee stock programs. Apple employees are eligible for discretionary restricted stock unit awards, and can purchase Apple stock at a discount if voluntarily participating in Apple's Employee Stock Purchase Plan. You'll also receive benefits including: Comprehensive medical and dental coverage, retirement benefits, a range of discounted products and free services, and for formal education related to advancing your career at Apple, reimbursement for certain educational expenses \\- including tuition. Additionally, this role might be eligible for discretionary bonuses or commission payments as well as relocation. Learn more about Apple Benefits  
+
+  
+
+Note: Apple benefit, compensation and employee stock programs are subject to eligibility requirements and other terms of the applicable plan or program.","","https://www.indeed.com/cmp/Apple","https://d2q79iu7y748jz.cloudfront.net/s/_squarelogo/256x256/0543909b7f6029855455e1cbb6a02a7f","http://www.apple.com","Cupertino, CA","10,000+","more than $10B (USD)","This is where you can do the best work of your life.","","","","","",""
+"in-71981192ee0c4c58","indeed","https://www.indeed.com/viewjob?jk=71981192ee0c4c58","https://jsv3.recruitics.com/redirect?rx_cid=3427&rx_jobId=200669000-0836&rx_url=https%3A%2F%2Fjobs.apple.com%2Fen-us%2Fdetails%2F200669000-0836%2Fml-compute-efficiency-automation-engineer-infrastructure-planning%3Fboard_id%3DJB001%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D122365%26rx_id%3D2b812456-6c6b-11f1-9561-1390942217c0%26rx_job%3D200669000-0836%26rx_medium%3Dcpc%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20260620T180412Z%26rx_vp%3Dcpc%26team%3DMLAI","ML Compute Efficiency Automation Engineer, Infrastructure & Planning","Apple","Cupertino, CA, US","2026-06-15","","direct_data","yearly",181100.0,318400.0,"USD",False,"","","","","Apple’s Platform Acceleration \\& Compute Efficiency (PACE) is a high\\-leverage team operating at the intersection of our ML organizations, underlying compute infrastructure, and core platform tooling. Our mission is to empower Apple’s software engineering teams with efficient, scalable compute. By driving out operational friction and optimizing the broader machine learning ecosystem, we directly accelerate the pace of development for our Software and AIML organization.  
+
+  
+
+Foundation models are central to Apple's user experiences and maximizing the efficiency of our ML compute is paramount. Compute efficiency sits at the center of this role, ensuring that Apple’s models run as fast, reliably, and cost\\-effectively as possible. In this role you will tackle optimization challenges, from maximizing hardware utilization across GPUs, TPUs, and custom Apple Silicon, to shaping workload scheduling and capacity allocation for large model serving.  
+
+  
+
+We are looking for a particular kind of builder, an exceptional engineer who can think through hard problems and code their way past them, especially the ones involving scale and the slow manual work that quietly drains a high\\-leverage team. The ideal candidate treats every repeated process as a system waiting to be automated, every manual escalation as a system not yet built, and every prioritization request as a problem the right tooling can solve faster. The resulting data forms a foundation for the rapid, high\\-quality decisions that empower Apple's technical and business leaders.  
+
+  
+
+This is a founding role. The majority of your time goes to AI automation, building the systems that turn manual operations into tooling that runs and corrects itself. Your remaining time will go towards hands\\-on ML compute efficiency, working along side senior ML efficiency engineers directly on the optimization problems behind the numbers. You will share ownership of PACE's governance and operations with our tools team who is actively building solutions with AI. The work a traditional operations team would grind through by hand, things like resource requests, allocation tracking, escalations, and efficiency reporting, you will turn into systems that run themselves and watch themselves. When you have done it well, the busywork is gone and PACE moves faster than its size says it should. Your challenging work will result in high development velocity and efficient compute, accelerating not only Apple, but also your career as well.  
+
+  
+
+**Description**  
+
+  
+
+* Govern compute as code. Build the systems of record for resource requests, allocations, and utilization, accurate and at scale, so leadership can trust the numbers.
+
+  
+
+* Hunt down ML inefficiency. Dig into inference and training workloads across GPUs, TPUs, and custom Apple Silicon, find where compute is wasted, trace it to a cause, and drive the fix.
+
+  
+
+* Work the real optimization problems: scheduling, capacity allocation, and serving cost, alongside the engineers who own those systems.
+
+  
+
+* Get rid of the toil. Replace the time\\-sink workflows, triage, reporting, reconciliation, with systems that handle the routine and pull a person in only when judgment matters. Drive manual escalations toward zero instead of standing up a tiered on call org.
+
+  
+
+* Make the data useful. Build the telemetry, schemas, and anomaly detection that surface efficiency and cost opportunities, then wire them into tooling that acts rather than just files a report.
+
+  
+
+* Rebuild what breaks at scale. When a process buckles under Apple scale ML demand, re\\-architect it so it grows with usage instead of headcount.
+
+  
+
+* Make a lasting impact. Turn what you build into reusable tooling so the rest of the team benefits without coming back to you each time.
+
+  
+
+**Preferred Qualifications**  
+
+  
+
+Production experience shipping automated or autonomous workflows  
+
+  
+
+Understanding of ML training and inference infrastructure, GPU and TPU utilization, training throughput, scheduling efficiency, and foundation model serving  
+
+  
+
+Experience building automated alerting or anomaly detection for infrastructure metrics  
+
+  
+
+Experience with FinOps, capacity planning, cloud cost management, or IT governance  
+
+  
+
+Knowledge of Django/Postgres  
+
+  
+
+Love for open\\-ended ""go figure it out and build it"" projects  
+
+  
+
+**Minimum Qualifications**  
+
+  
+
+BS in Computer Science, Computer Engineering, or equivalent practical experience.  
+
+  
+
+6 or more years building production software, automation, tooling, or data and infrastructure systems.  
+
+  
+
+A problem solver who builds first. You have designed things from scratch to wipe out manual work or get past a scale ceiling, and you can show us something you built.  
+
+  
+
+Fluent with AI tooling. Coding assistants as part of how you already work, not something you read about.  
+
+  
+
+Strong programming skills, Python or similar, or automation, pipelines, and tooling.  
+
+  
+
+SQL, plus dashboards or data products in something like Tableau, Looker, or Grafana.  
+
+  
+
+Experience designing data models or telemetry schemas for infrastructure, capacity, or utilization data.  
+
+  
+
+Experience running complex systems in a large scale compute, cloud, or infrastructure environment.  
+
+  
+
+Experience knowing where not to automate, and how to guardrail systems that act on their own.  
+
+  
+
+Strong cross\\-team collaborator who moves work forward through influence rather than authority, and is comfortable owning systems others rely on daily.  
+
+  
+
+**Pay \\& Benefits**  
+
+  
+
+At Apple, base pay is one part of our total compensation package and is determined within a range. This provides the opportunity to progress as you grow and develop within a role. The base pay range for this role is between $181,100 and $318,400, and your base pay will depend on your skills, qualifications, experience, and location.  
+
+  
+
+Apple employees also have the opportunity to become an Apple shareholder through participation in Apple's discretionary employee stock programs. Apple employees are eligible for discretionary restricted stock unit awards, and can purchase Apple stock at a discount if voluntarily participating in Apple's Employee Stock Purchase Plan. You'll also receive benefits including: Comprehensive medical and dental coverage, retirement benefits, a range of discounted products and free services, and for formal education related to advancing your career at Apple, reimbursement for certain educational expenses \\- including tuition. Additionally, this role might be eligible for discretionary bonuses or commission payments as well as relocation. Learn more about Apple Benefits  
+
+  
+
+Note: Apple benefit, compensation and employee stock programs are subject to eligibility requirements and other terms of the applicable plan or program.","","https://www.indeed.com/cmp/Apple","https://d2q79iu7y748jz.cloudfront.net/s/_squarelogo/256x256/0543909b7f6029855455e1cbb6a02a7f","http://www.apple.com","Cupertino, CA","10,000+","more than $10B (USD)","This is where you can do the best work of your life.","","","","","",""
+"in-74c3f19aae08b17b","indeed","https://www.indeed.com/viewjob?jk=74c3f19aae08b17b","https://jsv3.recruitics.com/redirect?rx_cid=3427&rx_jobId=200630949-0836&rx_url=https%3A%2F%2Fjobs.apple.com%2Fen-us%2Fdetails%2F200630949-0836%2Fsenior-backend-software-engineer-apple-pay%3Fboard_id%3DJB001%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D122365%26rx_id%3D29c89e0b-6c6b-11f1-9561-cf7145f11957%26rx_job%3D200630949-0836%26rx_medium%3Dcpc%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20260620T180412Z%26rx_vp%3Dcpc%26team%3DSFTWR","Senior Backend Software Engineer, Apple Pay","Apple","Cupertino, CA, US","2025-11-10","","direct_data","yearly",181100.0,272100.0,"USD",False,"","","","","Imagine what you could do here! At Apple, great ideas have a way of becoming phenomenal products, services, and customer experiences very quickly. Are you passionate about building massively scalable services that surprise and delight? Do you have a natural curiosity for learning new technologies? If you are passionate about software engineering, crave building systems that run at scale, love solving meaningful problems, and thrive in a fast\\-paced environment, then we would love to hear from you!  
+
+  
+
+**Description**  
+
+  
+
+Apple Pay brought mobile payment to millions of customers, and it’s just the beginning. We are looking for engineers who are equally comfortable working at the bits and bytes level and designing state\\-of\\-the\\-art object\\-oriented web services. The people here at Apple don’t just build products \\- we craft the kind of wonder that’s revolutionized entire industries. It’s the diversity of those people and their ideas that support the innovation that runs through everything we do, from amazing technology to industry\\-leading environmental efforts. "",""responsibilities"":""Architect and implement new features for Apple Pay  
+
+  
+
+Write bullet\\-proof code (thread\\-safe, performant, object\\-oriented, and inherently testable)  
+
+  
+
+Work directly with the business team to collaborate on current and future initiatives.  
+
+  
+
+Work directly with the client teams on feature definition and development  
+
+  
+
+Design specifications and protocols to tackle novel problems  
+
+  
+
+**Preferred Qualifications**  
+
+  
+
+MS degree with software development experience or equivalent experience  
+
+  
+
+Experience/understanding of security and cryptography  
+
+  
+
+Experience with EMV, tokenization, and payment security standards  
+
+  
+
+Designing and implementing PCI DSS\\-compliant systems  
+
+  
+
+**Minimum Qualifications**  
+
+  
+
+We want you to have experience with object\\-oriented analysis and design using languages such as Java or Kotlin.  
+
+  
+
+We are looking for experience in developing scalable and distributed systems.  
+
+  
+
+Experience authoring and supporting web services  
+
+  
+
+Experience with Relational and NoSQL Databases  
+
+  
+
+Experience with Cloud Engineering  
+
+  
+
+BS degree in computer science or equivalent field, plus 5\\+ years of software development experience or equivalent experience  
+
+  
+
+**Pay \\& Benefits**  
+
+  
+
+At Apple, base pay is one part of our total compensation package and is determined within a range. This provides the opportunity to progress as you grow and develop within a role. The base pay range for this role is between $181,100 and $272,100, and your base pay will depend on your skills, qualifications, experience, and location.  
+
+  
+
+Apple employees also have the opportunity to become an Apple shareholder through participation in Apple's discretionary employee stock programs. Apple employees are eligible for discretionary restricted stock unit awards, and can purchase Apple stock at a discount if voluntarily participating in Apple's Employee Stock Purchase Plan. You'll also receive benefits including: Comprehensive medical and dental coverage, retirement benefits, a range of discounted products and free services, and for formal education related to advancing your career at Apple, reimbursement for certain educational expenses \\- including tuition. Additionally, this role might be eligible for discretionary bonuses or commission payments as well as relocation. Learn more about Apple Benefits  
+
+  
+
+Note: Apple benefit, compensation and employee stock programs are subject to eligibility requirements and other terms of the applicable plan or program.","","https://www.indeed.com/cmp/Apple","https://d2q79iu7y748jz.cloudfront.net/s/_squarelogo/256x256/0543909b7f6029855455e1cbb6a02a7f","http://www.apple.com","Cupertino, CA","10,000+","more than $10B (USD)","This is where you can do the best work of your life.","","","","","",""
+"li-4430042399","linkedin","https://www.linkedin.com/jobs/view/4430042399","","Software Engineer, New Grad (AI)","Hack Chicago","San Francisco, CA","2026-06-19","","","","","","",False,"","","","","","","https://www.linkedin.com/company/hackchicago","","","","","","","","","","","",""
+"li-4419370113","linkedin","https://www.linkedin.com/jobs/view/4419370113","","Software Engineer, Early Career","Affirm","San Francisco, CA","2026-06-19","","","","","","",False,"","","","","","","https://www.linkedin.com/company/affirm","","","","","","","","","","","",""
+"li-4420617450","linkedin","https://www.linkedin.com/jobs/view/4420617450","","Software Engineer, Web Infrastructure","Notion","San Francisco, CA","2026-06-19","","","","","","",False,"","","","","","","https://www.linkedin.com/company/notionhq","","","","","","","","","","","",""
+"li-4278657470","linkedin","https://www.linkedin.com/jobs/view/4278657470","","Software Engineer","Tarro","San Mateo, CA","2026-06-19","","","","","","",False,"","","","","","","https://www.linkedin.com/company/teamtarro","","","","","","","","","","","",""
+"li-4422479744","linkedin","https://www.linkedin.com/jobs/view/4422479744","","Software Engineer, Backend","Ema","","2026-06-19","","","","","","",False,"","","","","","","https://www.linkedin.com/company/ema-unlimited","","","","","","","","","","","",""
+"li-4420097031","linkedin","https://www.linkedin.com/jobs/view/4420097031","","Software Engineer, API SDK","OpenAI","San Francisco, CA","2026-06-19","","","","","","",False,"","","","","","","https://www.linkedin.com/company/openai","","","","","","","","","","","",""
+"li-4429665623","linkedin","https://www.linkedin.com/jobs/view/4429665623","","Member of Technical Staff, SWE","hillclimb","San Francisco, CA","2026-06-19","","","","","","",False,"","","","","","","https://www.linkedin.com/company/hillclimb","","","","","","","","","","","",""
+"li-4429389528","linkedin","https://www.linkedin.com/jobs/view/4429389528","","Software Engineer, Data Platform","Discord","","2026-06-18","","","","","","",False,"","","","","","","https://www.linkedin.com/company/discord","","","","","","","","","","","",""
+"li-4411249093","linkedin","https://www.linkedin.com/jobs/view/4411249093","","Software Engineer, Compute Platform","Replit","Foster City, CA","2026-06-18","","","","","","",False,"","","","","","","https://www.linkedin.com/company/repl-it","","","","","","","","","","","",""
+"li-4374543110","linkedin","https://www.linkedin.com/jobs/view/4374543110","","Backend Software Engineer","Nclusion","Palo Alto, CA","2026-06-18","","","","","","",False,"","","","","","","https://www.linkedin.com/company/nclusion-inc","","","","","","","","","","","",""
+"li-4347897167","linkedin","https://www.linkedin.com/jobs/view/4347897167","","Software Engineer","Cognition","San Francisco, CA","2026-06-18","","","","","","",False,"","","","","","","https://www.linkedin.com/company/cognition-ai-labs","","","","","","","","","","","",""
+"li-4431301086","linkedin","https://www.linkedin.com/jobs/view/4431301086","","Software Engineer, New Grad (AI)","Solinius","San Francisco, CA","","","","","","","",False,"","","","","","","https://www.linkedin.com/company/solinius","","","","","","","","","","","",""
+"li-4431326079","linkedin","https://www.linkedin.com/jobs/view/4431326079","","Software Engineer, New Grad","Butler Labs","San Francisco, CA","","","","","","","",False,"","","","","","","https://www.linkedin.com/company/butlerlabs","","","","","","","","","","","",""
+"li-4431308324","linkedin","https://www.linkedin.com/jobs/view/4431308324","","Software Engineer, New Grad (AI)","mmmanyfold dev studio","San Francisco, CA","","","","","","","",False,"","","","","","","https://www.linkedin.com/company/mmmanyfold","","","","","","","","","","","",""
+"li-4431320136","linkedin","https://www.linkedin.com/jobs/view/4431320136","","Software Engineer, New Grad (AI)","Butler Labs","San Francisco, CA","","","","","","","",False,"","","","","","","https://www.linkedin.com/company/butlerlabs","","","","","","","","","","","",""
+"li-4411650169","linkedin","https://www.linkedin.com/jobs/view/4411650169","","Software Engineer, Trust","Notion","San Francisco, CA","","","","","","","",False,"","","","","","","https://www.linkedin.com/company/notionhq","","","","","","","","","","","",""
+"li-4431334524","linkedin","https://www.linkedin.com/jobs/view/4431334524","","Software Engineer | Various Levels","Equal Opportunity Ventures","San Francisco, CA","","","","","","","",False,"","","","","","","https://www.linkedin.com/company/eo-ventures","","","","","","","","","","","",""
+"li-4317469113","linkedin","https://www.linkedin.com/jobs/view/4317469113","","Software Engineer","Opal Security","San Francisco, CA","","","","","","","",False,"","","","","","","https://www.linkedin.com/company/opalsecurity","","","","","","","","","","","",""
+"li-4431321735","linkedin","https://www.linkedin.com/jobs/view/4431321735","","Software Engineer","Tech Jobs for Good","San Francisco, CA","","","","","","","",False,"","","","","","","https://www.linkedin.com/company/tech-jobs-for-good","","","","","","","","","","","",""
+"li-4253102305","linkedin","https://www.linkedin.com/jobs/view/4253102305","","Software Engineer, Full Stack","Sift","San Francisco, CA","","","","","","","",False,"","","","","","","https://www.linkedin.com/company/sift-stack","","","","","","","","","","","",""
